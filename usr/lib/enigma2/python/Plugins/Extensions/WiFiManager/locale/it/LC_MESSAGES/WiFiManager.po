@@ -1,0 +1,5490 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: WiFiManager\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-19 13:52+0100\n"
+"PO-Revision-Date: 2025-11-19 13:55+0100\n"
+"Last-Translator: \n"
+"Language-Team: <ekekaz@gmail.com>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SearchPath-0: plugin.py\n"
+"X-Poedit-SearchPath-1: WiFiManager.py\n"
+"X-Poedit-SearchPath-2: modules/config.py\n"
+"X-Poedit-SearchPath-3: modules/connect.py\n"
+"X-Poedit-SearchPath-4: modules/detailed_info.py\n"
+"X-Poedit-SearchPath-5: modules/diagnostics.py\n"
+"X-Poedit-SearchPath-6: modules/iwconfig.py\n"
+"X-Poedit-SearchPath-7: modules/iwlibs.py\n"
+"X-Poedit-SearchPath-8: modules/iwlist.py\n"
+"X-Poedit-SearchPath-9: modules/iwlist_tools.py\n"
+"X-Poedit-SearchPath-10: modules/monitor.py\n"
+"X-Poedit-SearchPath-11: modules/scanner.py\n"
+"X-Poedit-SearchPath-12: modules/speedtest.py\n"
+"X-Poedit-SearchPath-13: modules/speedtest_manager.py\n"
+"X-Poedit-SearchPath-14: modules/speedtest_simple.py\n"
+"X-Poedit-SearchPath-15: modules/tools.py\n"
+
+#: WiFiManager.py:101
+msgid "WiFi Manager v."
+msgstr "Gestore WiFi v."
+
+#: WiFiManager.py:102
+msgid "Select an option"
+msgstr "Seleziona un opzione"
+
+#: WiFiManager.py:105
+msgid "Scanner"
+msgstr "Scansione"
+
+#: WiFiManager.py:109 modules/iwlist_tools.py:485
+msgid "Monitor"
+msgstr ""
+
+#: WiFiManager.py:113 WiFiManager.py:190 modules/connect.py:1023
+msgid "Connect"
+msgstr "Connetti"
+
+#: WiFiManager.py:117
+msgid "Diagnostics"
+msgstr "Diagnostica"
+
+#: WiFiManager.py:121
+msgid "Details Info"
+msgstr "Dettagli Info"
+
+#: WiFiManager.py:125
+msgid "Tools"
+msgstr "Strumenti"
+
+#: WiFiManager.py:129
+msgid "Config"
+msgstr "Configura"
+
+#: WiFiManager.py:133 WiFiManager.py:152
+msgid "Speedtest"
+msgstr ""
+
+#: WiFiManager.py:137
+msgid "Info"
+msgstr "Informazioni"
+
+#: WiFiManager.py:143
+msgid "Scan for available networks"
+msgstr "Cerca le reti disponibili"
+
+#: WiFiManager.py:144
+msgid "Real-time signal quality monitor"
+msgstr "Monitoraggio della qualità del segnale in tempo reale"
+
+#: WiFiManager.py:145
+msgid "Connect to WiFi networks"
+msgstr "Connettiti alle reti WiFi"
+
+#: WiFiManager.py:147
+msgid "WiFi diagnostics and tests"
+msgstr "Diagnostica e test WiFi"
+
+#: WiFiManager.py:148
+msgid "Complete iwconfig-like information"
+msgstr "Informazioni complete simili a iwconfig"
+
+#: WiFiManager.py:149
+msgid "Advanced Tools"
+msgstr "Strumenti Avanzati"
+
+#: WiFiManager.py:151
+msgid "Advanced WiFi configuration"
+msgstr "Configurazione WiFi avanzata"
+
+#: WiFiManager.py:153
+msgid "About"
+msgstr "Informazioni"
+
+#: WiFiManager.py:172
+msgid "WiFi Manager"
+msgstr "Gestore WiFi"
+
+#: WiFiManager.py:185 modules/config.py:415
+msgid "Password"
+msgstr "Password"
+
+#: WiFiManager.py:186
+msgid "Remember password"
+msgstr "Ricorda la password"
+
+#: WiFiManager.py:293
+msgid ""
+"Need help or have questions about WiFi Manager?\n"
+"\n"
+msgstr ""
+"Hai bisogno di aiuto o hai domande su WiFi Manager?\n"
+"\n"
+
+#: WiFiManager.py:294
+msgid "For troubleshooting, detailed guidance, or community support, visit:\n"
+msgstr ""
+"Per la risoluzione dei problemi, una guida dettagliata o il supporto della "
+"community, visita:\n"
+
+#: WiFiManager.py:297
+msgid "These forums are great places to get help,\n"
+msgstr "Questi forum sono ottimi posti per ottenere aiuto,\n"
+
+#: WiFiManager.py:298
+msgid "share experiences,and connect with other users."
+msgstr "condividere esperienze e connettersi con altri utenti."
+
+#: WiFiManager.py:324 modules/iwlist.py:107 modules/monitor.py:101
+msgid "No WiFi interfaces found"
+msgstr "Nessuna interfaccia WiFi trovato"
+
+#: WiFiManager.py:335
+#, python-brace-format
+msgid "Error opening {module}: {error}"
+msgstr "Errore apertura {module}: {error}"
+
+#: WiFiManager.py:342 WiFiManager.py:397 modules/iwlist.py:59
+#: modules/iwlist_tools.py:68
+msgid "Advanced Scan"
+msgstr "Scansione  Avanzata"
+
+#: WiFiManager.py:343 WiFiManager.py:398 modules/iwlist.py:60
+#: modules/iwlist_tools.py:69 modules/iwlist_tools.py:229
+msgid "Channel Info"
+msgstr "Informazioni sul canale"
+
+#: WiFiManager.py:344 WiFiManager.py:399 modules/iwlist.py:61
+#: modules/iwlist_tools.py:70 modules/iwlist_tools.py:255
+msgid "Bitrate Info"
+msgstr "Informazioni sul bitrate"
+
+#: WiFiManager.py:345 WiFiManager.py:400 modules/iwlist.py:62
+#: modules/iwlist_tools.py:71 modules/iwlist_tools.py:281
+msgid "Encryption Info"
+msgstr "Informazioni sulla crittografia"
+
+#: WiFiManager.py:346 WiFiManager.py:401 modules/iwlist.py:63
+#: modules/iwlist_tools.py:72 modules/iwlist_tools.py:307
+msgid "Power Management"
+msgstr "Impostazioni di gestione"
+
+#: WiFiManager.py:347 WiFiManager.py:402 modules/iwlist.py:64
+#: modules/iwlist_tools.py:73 modules/iwlist_tools.py:333
+msgid "Retry Limits"
+msgstr "Limiti di ripetizione"
+
+#: WiFiManager.py:348 WiFiManager.py:403 modules/iwlist.py:65
+#: modules/iwlist_tools.py:74 modules/iwlist_tools.py:359
+msgid "Access Points"
+msgstr "Punti di accesso"
+
+#: WiFiManager.py:349 WiFiManager.py:404 modules/iwlist_tools.py:75
+msgid "Advanced Config"
+msgstr "Configurazione Avanzata"
+
+#: WiFiManager.py:350 WiFiManager.py:405 modules/iwlist_tools.py:76
+msgid "Restart WiFi Interface"
+msgstr "Riavvio interfaccia WiFi"
+
+#: WiFiManager.py:351 WiFiManager.py:406 modules/iwlist_tools.py:77
+msgid "Reload WiFi Modules"
+msgstr "Ricarica i moduli WiFi"
+
+#: WiFiManager.py:352 WiFiManager.py:407 modules/iwlist_tools.py:78
+msgid "Check System Logs"
+msgstr "Controllare i registri di sistema"
+
+#: WiFiManager.py:358 WiFiManager.py:425 modules/iwlist_tools.py:87
+msgid "WiFi Advanced Tools"
+msgstr "Strumenti Avanzati WiFi"
+
+#: WiFiManager.py:397
+msgid "Detailed network scanning with signal strength and encryption info"
+msgstr ""
+"Scansione dettagliata della rete con informazioni sulla potenza del segnale "
+"e sulla crittografia"
+
+#: WiFiManager.py:398
+msgid "Available frequencies and channels for your region"
+msgstr "Frequenze e canali disponibili per la tua regione"
+
+#: WiFiManager.py:399
+msgid "Supported bitrates and current transmission rates"
+msgstr "Bitrate supportati e velocità di trasmissione attuali"
+
+#: WiFiManager.py:400
+msgid "Encryption keys and security protocols"
+msgstr "Chiavi di crittografia e protocolli di sicurezza"
+
+#: WiFiManager.py:401
+msgid "Power management settings and power saving modes"
+msgstr ""
+"Impostazioni di gestione dell'alimentazione e modalità di risparmio "
+"energetico"
+
+#: WiFiManager.py:402
+msgid "Packet retry limits and frame lifetime settings"
+msgstr ""
+"Limiti di ripetizione dei pacchetti e impostazioni della durata dei frame"
+
+#: WiFiManager.py:403
+msgid "List of access points and connected peer stations"
+msgstr "Elenco dei punti di accesso e delle stazioni peer connesse"
+
+#: WiFiManager.py:404
+msgid "Advanced WiFi interface configuration"
+msgstr "Configurazione avanzata dell'interfaccia WiFi"
+
+#: WiFiManager.py:405
+msgid "Restart wireless interface to reset connectivity"
+msgstr "Riavviare l'interfaccia wireless per ripristinare la connettività"
+
+#: WiFiManager.py:406
+msgid "Reload kernel WiFi modules to fix driver issues"
+msgstr "Ricarica i moduli WiFi del kernel per risolvere i problemi del driver"
+
+#: WiFiManager.py:407
+msgid "Check system logs for WiFi errors and connection issues"
+msgstr ""
+"Controllare i registri di sistema per errori Wi-Fi e problemi di connessione"
+
+#: WiFiManager.py:411 WiFiManager.py:453
+msgid "Select a tool to see description"
+msgstr "Seleziona uno strumento per visualizzare informazioni"
+
+#: WiFiManager.py:412 modules/detailed_info.py:59 modules/iwlist.py:149
+#: modules/iwlist_tools.py:63 modules/speedtest_manager.py:73
+msgid "Close"
+msgstr "Esci"
+
+#: WiFiManager.py:413
+msgid "Select"
+msgstr "Seleziona"
+
+#: WiFiManager.py:431
+msgid ""
+"Performs a detailed scan of available WiFi networks showing:\n"
+"- Signal strength\n"
+"- Encryption type\n"
+"- Channels\n"
+"- Frequency bands\n"
+"- MAC addresses"
+msgstr ""
+"Esegue una scansione dettagliata delle reti Wi-Fi disponibili, mostrando:\n"
+"- Potenza del segnale\n"
+"- Tipo di crittografia\n"
+"- Canali\n"
+"- Bande di frequenza\n"
+"- Indirizzi MAC"
+
+#: WiFiManager.py:432
+msgid ""
+"Shows available channels and frequencies for your region:\n"
+"- 2.4GHz channels (1-14)\n"
+"- 5GHz channels\n"
+"- Regulatory domain info\n"
+"- Channel widths"
+msgstr ""
+"Mostra i canali e le frequenze disponibili per la tua regione:\n"
+"- Canali a 2,4 GHz (1-14)\n"
+"- Canali a 5 GHz\n"
+"- Informazioni sul dominio normativo\n"
+"- Larghezza dei canali"
+
+#: WiFiManager.py:433
+msgid ""
+"Displays supported bitrates and current transmission rates:\n"
+"- Available bitrates\n"
+"- Current bitrate\n"
+"- MCS indexes (for 802.11n/ac)\n"
+"- HT/VHT capabilities"
+msgstr ""
+"Visualizza i bitrate supportati e le velocità di trasmissione correnti:\n"
+"- Bitrate disponibili\n"
+"- Bitrate corrente\n"
+"- Indici MCS (per 802.11n/ac)\n"
+"- Funzionalità HT/VHT"
+
+#: WiFiManager.py:434
+msgid ""
+"Shows encryption and security information:\n"
+"- Supported encryption types\n"
+"- Current encryption\n"
+"- Key management\n"
+"- Security protocols"
+msgstr ""
+"Mostra informazioni su crittografia e sicurezza:\n"
+"- Tipi di crittografia supportati\n"
+"- Crittografia corrente\n"
+"- Gestione delle chiavi\n"
+"- Protocolli di sicurezza"
+
+#: WiFiManager.py:435
+msgid ""
+"Displays power management settings:\n"
+"- Current power state\n"
+"- Power saving mode\n"
+"- Transmission power\n"
+"- Power management features"
+msgstr ""
+"Visualizza le impostazioni di gestione dell'alimentazione:\n"
+"- Stato di alimentazione attuale\n"
+"- Modalità di risparmio energetico\n"
+"- Potenza di trasmissione\n"
+"- Funzioni di gestione dell'alimentazione"
+
+#: WiFiManager.py:436
+msgid ""
+"Shows packet retry limits and settings:\n"
+"- Retry short limit\n"
+"- Retry long limit\n"
+"- Frame lifetime\n"
+"- Retry statistics"
+msgstr ""
+"Mostra i limiti e le impostazioni di ripetizione dei pacchetti:\n"
+"- Limite breve di ripetizione\n"
+"- Limite lungo di ripetizione\n"
+"- Durata del frame\n"
+"- Statistiche di ripetizione"
+
+#: WiFiManager.py:437
+msgid ""
+"Lists access points and peer stations:\n"
+"- Connected stations\n"
+"- AP information\n"
+"- Peer statistics\n"
+"- Connection quality"
+msgstr ""
+"Elenca i punti di accesso e le stazioni peer:\n"
+"- Stazioni connesse\n"
+"- Informazioni sugli AP\n"
+"- Statistiche peer\n"
+"- Qualità della connessione"
+
+#: WiFiManager.py:438
+msgid ""
+"Advanced WiFi interface configuration:\n"
+"- Operation mode (Managed/AP/Monitor)\n"
+"- Channel selection\n"
+"- TX power control\n"
+"- Basic interface settings"
+msgstr ""
+"Configurazione avanzata dell'interfaccia WiFi:\n"
+"- Modalità operativa (Gestita/AP/Monitor)\n"
+"- Selezione del canale\n"
+"- Controllo della potenza di trasmissione\n"
+"- Impostazioni di base dell'interfaccia"
+
+#: WiFiManager.py:439
+msgid ""
+"Restarts the WiFi interface:\n"
+"- Brings interface down/up\n"
+"- Reinitializes driver\n"
+"- Preserves configuration\n"
+"- Quick connectivity reset"
+msgstr ""
+"Riavvia l'interfaccia WiFi:\n"
+"- Disattiva/attiva l'interfaccia\n"
+"- Reinizializza il driver\n"
+"- Mantiene la configurazione\n"
+"- Ripristino rapido della connettività"
+
+#: WiFiManager.py:440
+msgid ""
+"Reloads WiFi kernel modules:\n"
+"- Unloads/loads drivers\n"
+"- Resets hardware\n"
+"- Fixes driver issues\n"
+"- Requires root access"
+msgstr ""
+"Ricarica i moduli del kernel WiFi:\n"
+"- Scarica/carica i driver\n"
+"- Reimposta l'hardware\n"
+"- Risolve i problemi dei driver\n"
+"- Richiede l'accesso root"
+
+#: WiFiManager.py:441
+msgid ""
+"Checks system logs for WiFi errors:\n"
+"- Kernel messages (dmesg)\n"
+"- System logs\n"
+"- Driver errors\n"
+"- Connection issues"
+msgstr ""
+"Controlla i registri di sistema per errori WiFi:\n"
+"- Messaggi del kernel (dmesg)\n"
+"- Registri di sistema\n"
+"- Errori del driver\n"
+"- Problemi di connessione"
+
+#: WiFiManager.py:443
+msgid "No help available for this tool."
+msgstr "Nessun aiuto  disponibile per la selezione."
+
+#: WiFiManager.py:456
+msgid "Error loading help"
+msgstr "Errore durante il caricamento della guida"
+
+#: modules/config.py:45
+msgid "Automatic (DHCP)"
+msgstr "Automatico (DHCP)"
+
+#: modules/config.py:46
+msgid "Manual (Static IP)"
+msgstr "Manuale (IP Statico)"
+
+#: modules/config.py:169 modules/iwlist_tools.py:511
+msgid "Cancel"
+msgstr "Annulla"
+
+#: modules/config.py:170 modules/config.py:212
+msgid "Save & Connect"
+msgstr "Salva e Connetti"
+
+#: modules/config.py:171 modules/config.py:452
+msgid "Advanced"
+msgstr "Avanzato"
+
+#: modules/config.py:172 modules/iwlist_tools.py:513
+msgid "Defaults"
+msgstr "Predefiniti"
+
+#: modules/config.py:184
+#, python-brace-format
+msgid "Configure {}"
+msgstr "Configura {}"
+
+#: modules/config.py:387
+msgid ""
+"WiFi settings applied successfully\n"
+"\n"
+msgstr ""
+"Impostazioni WiFi applicate correttamente\n"
+"\n"
+
+#: modules/config.py:388
+#, python-brace-format
+msgid "Applied: {} commands\n"
+msgstr "Applicato: {} comandi\n"
+
+#: modules/config.py:390
+#, python-brace-format
+msgid "Failed: {} commands"
+msgstr "Errore: {} comandi"
+
+#: modules/config.py:393
+msgid ""
+"No settings were applied\n"
+"\n"
+"Failed commands:\n"
+msgstr ""
+"Nessuna impostazione applicata\n"
+"\n"
+"Comandi non riusciti:\n"
+
+#: modules/config.py:407
+msgid "Interface"
+msgstr "Interfaccia"
+
+#: modules/config.py:409
+msgid "Network Name (SSID)"
+msgstr "Nome della rete (SSID)"
+
+#: modules/config.py:410
+msgid "Hidden Network"
+msgstr "Rete Nascosta"
+
+#: modules/config.py:411 modules/diagnostics.py:381
+msgid "Encryption"
+msgstr "Crittografia"
+
+#: modules/config.py:419
+msgid "WEP Key Type"
+msgstr "Tipo WEP Key"
+
+#: modules/config.py:424
+msgid "IP Configuration"
+msgstr "Configurazione IP"
+
+#: modules/config.py:428
+msgid "IP Address"
+msgstr "Indirizzo IP"
+
+#: modules/config.py:429
+msgid "Netmask"
+msgstr ""
+
+#: modules/config.py:430
+msgid "Gateway"
+msgstr ""
+
+#: modules/config.py:431
+msgid "DNS Server 1"
+msgstr ""
+
+#: modules/config.py:432
+msgid "DNS Server 2"
+msgstr ""
+
+#: modules/config.py:438 modules/iwlist_tools.py:504
+msgid "Operation Mode"
+msgstr "Modalità operativa"
+
+#: modules/config.py:439 modules/iwlist.py:270 modules/iwlist_tools.py:505
+msgid "Channel"
+msgstr "Canale"
+
+#: modules/config.py:440 modules/iwlist_tools.py:506
+msgid "TX Power"
+msgstr "Potenza trasmissione"
+
+#: modules/config.py:441
+msgid "RTS Threshold"
+msgstr "Soglia RTS"
+
+#: modules/config.py:442
+msgid "Fragmentation"
+msgstr "Frammentazione"
+
+#: modules/config.py:443
+msgid "Country Code"
+msgstr "Codice Paese"
+
+#: modules/config.py:444
+msgid "Data Rate"
+msgstr "Velocità dati"
+
+#: modules/config.py:452
+msgid "Basic"
+msgstr "Di base"
+
+#: modules/config.py:468
+msgid "Please enter a network name"
+msgstr "Prego Inserire il nome della Rete"
+
+#: modules/config.py:472
+msgid "Please enter a password"
+msgstr "Prego Inserire la password"
+
+#: modules/config.py:600
+msgid "All settings reset to defaults"
+msgstr "Tutte le impostazioni vengono ripristinate ai valori predefiniti"
+
+#: modules/connect.py:96
+msgid "Initializing WiFi..."
+msgstr "Inizializzazione WiFi in corso..."
+
+#: modules/connect.py:97 modules/diagnostics.py:56 modules/monitor.py:80
+#: modules/scanner.py:86
+msgid "Exit"
+msgstr "Esci"
+
+#: modules/connect.py:100 modules/connect.py:197 modules/connect.py:203
+#: modules/scanner.py:83
+msgid "Scan"
+msgstr "Scansione"
+
+#: modules/connect.py:118
+msgid "WiFi Connection Manager"
+msgstr "Gestore Connessione WiFi"
+
+#: modules/connect.py:137 modules/connect.py:181 modules/iwlist_tools.py:383
+msgid "No WiFi interface available"
+msgstr "Nessuna interfaccia WiFi disponibile"
+
+#: modules/connect.py:141
+msgid "Performing initial scan..."
+msgstr "Esecuzione della scansione iniziale..."
+
+#: modules/connect.py:153
+#, python-brace-format
+msgid "Interface found: {}"
+msgstr "Interfaccia trovata: {}"
+
+#: modules/connect.py:156
+msgid "No WiFi interface found"
+msgstr "Nessuna interfaccia WiFi trovata"
+
+#: modules/connect.py:157
+msgid "No WiFi interface detected. Please check your hardware."
+msgstr "Nessuna interfaccia WiFi rilevata. Controlla l'hardware."
+
+#: modules/connect.py:185
+msgid "Scanning..."
+msgstr "Scansione..."
+
+#: modules/connect.py:186
+msgid "Scanning for networks..."
+msgstr "Scansione delle reti..."
+
+#: modules/connect.py:204
+msgid "Scan failed"
+msgstr "Scansione  fallita"
+
+#: modules/connect.py:222 modules/detailed_info.py:207
+#: modules/detailed_info.py:212 modules/detailed_info.py:217
+#: modules/detailed_info.py:222 modules/detailed_info.py:227
+#: modules/detailed_info.py:232 modules/detailed_info.py:268
+#: modules/detailed_info.py:309 modules/detailed_info.py:385
+#: modules/scanner.py:184 modules/scanner.py:432 modules/scanner.py:495
+#: modules/scanner.py:505 modules/scanner.py:506
+#: modules/speedtest_manager.py:195 modules/speedtest_manager.py:197
+#: modules/speedtest_manager.py:198 modules/speedtest_manager.py:200
+#: modules/speedtest_simple.py:72 modules/speedtest_simple.py:73
+#: modules/speedtest_simple.py:74 modules/speedtest_simple.py:75
+#: modules/speedtest_simple.py:76 modules/speedtest_simple.py:92
+#: modules/speedtest_simple.py:309 modules/speedtest_simple.py:310
+#: modules/speedtest_simple.py:411 modules/speedtest_simple.py:414
+#: modules/speedtest_simple.py:415 modules/speedtest_simple.py:418
+#: modules/speedtest_simple.py:424 modules/speedtest_simple.py:425
+#: modules/speedtest_simple.py:426 modules/tools.py:214 modules/tools.py:218
+#: modules/tools.py:229 modules/tools.py:233 modules/tools.py:268
+#: modules/tools.py:276 modules/tools.py:292 modules/tools.py:296
+#: modules/tools.py:302 modules/tools.py:577
+msgid "Unknown"
+msgstr "Errore Sconosciuto"
+
+#: modules/connect.py:234
+msgid "[LOCK]"
+msgstr ""
+
+#: modules/connect.py:235
+msgid "Secured"
+msgstr "Protetto"
+
+#: modules/connect.py:237
+msgid "[OPEN]"
+msgstr ""
+
+#: modules/connect.py:238
+msgid "Open"
+msgstr "Apri"
+
+#: modules/connect.py:242
+msgid "[SAVED] "
+msgstr ""
+
+#: modules/connect.py:246
+#, python-brace-format
+msgid "{connection}{saved}{icon} {essid} | {security} | {signal} dBm"
+msgstr ""
+
+#: modules/connect.py:283
+#, python-brace-format
+msgid "CONNECTED to: {} - Press OK for options"
+msgstr "CONNESSO a: {} - Premere OK per le opzioni"
+
+#: modules/connect.py:287
+#, python-brace-format
+msgid "{} - Password saved - Press OK for options"
+msgstr "{} - Password salvata - Premere OK per le opzioni"
+
+#: modules/connect.py:289
+#, python-brace-format
+msgid "{} - Password required - Press OK for options"
+msgstr "{} - Password richiesta - Premere OK per le opzioni"
+
+#: modules/connect.py:292
+#, python-brace-format
+msgid "{} - Open network - Press OK for options"
+msgstr "{} - Rete Aperta - Premi OK per le opzioni"
+
+#: modules/connect.py:317 modules/connect.py:336 modules/connect.py:860
+msgid "No IP"
+msgstr "Nessun IP"
+
+#: modules/connect.py:322 modules/connect.py:328
+msgid "DHCP"
+msgstr ""
+
+#: modules/connect.py:328
+msgid "Static"
+msgstr "Statico"
+
+#: modules/connect.py:333
+#, python-brace-format
+msgid ""
+"CONNECTED to: {essid}\n"
+"IP: {ip} | Network: {network_type}\n"
+"Signal: {quality} ({strength} dBm)\n"
+"Press OK for options"
+msgstr ""
+"CONNESSO a: {essid}\n"
+"IP: {ip} | Rete: {network_type}\n"
+"Segnale: {quality} ({strength} dBm)\n"
+"Premi OK per le opzioni"
+
+#: modules/connect.py:344
+#, python-brace-format
+msgid ""
+"{essid} - Password saved\n"
+"Signal: {quality} ({strength} dBm)\n"
+"Press OK to connect or edit"
+msgstr ""
+"{essid} - Password salvata\n"
+"Segnale: {quality} ({strength} dBm)\n"
+"Premi OK per connetterti o modificare"
+
+#: modules/connect.py:353
+#, python-brace-format
+msgid ""
+"{essid} - Password required\n"
+"Signal: {quality} ({strength} dBm)\n"
+"Press OK to enter password"
+msgstr ""
+"{essid} - Password richiesta\n"
+"Segnale: {quality} ({strength} dBm)\n"
+"Premi OK per inserire la password"
+
+#: modules/connect.py:362
+#, python-brace-format
+msgid ""
+"{essid} - Open network\n"
+"Signal: {quality} ({strength} dBm)\n"
+"Press OK to connect"
+msgstr ""
+"{essid} - Rete aperta\n"
+"Segnale: {quality} ({strength} dBm)\n"
+"Premi OK per connetterti"
+
+#: modules/connect.py:428
+msgid "No networks found - Press BLUE to rescan"
+msgstr "Nessuna rete trovata - Premi BLU per ripetere la scansione"
+
+#: modules/connect.py:429 modules/iwlist_tools.py:185
+#: modules/iwlist_tools.py:199
+msgid "No networks found"
+msgstr "Nessuna Network trovato"
+
+#: modules/connect.py:610 modules/connect.py:1057
+#, python-format
+msgid "Connecting to %s..."
+msgstr "Connessione a %s..."
+
+#: modules/connect.py:627
+#, python-format
+msgid "Connected to %s"
+msgstr "Connesso a %s"
+
+#: modules/connect.py:630
+#, python-format
+msgid "Failed to connect to %s"
+msgstr "Impossibile connettersi a %s"
+
+#: modules/connect.py:641
+msgid "Connected successfully!"
+msgstr "Connessione completata con successo!"
+
+#: modules/connect.py:643
+msgid "Connection failed!"
+msgstr "Connessione  fallita!"
+
+#: modules/connect.py:691
+#, python-format
+msgid ""
+"WiFi and network configuration saved for %s\n"
+"\n"
+"Connect now?"
+msgstr ""
+"Configurazione Wi-Fi e di rete salvata per %s\n"
+"\n"
+"Connettersi ora?"
+
+#: modules/connect.py:722
+#, python-format
+msgid ""
+"Password saved for %s\n"
+"\n"
+"Connect now?"
+msgstr ""
+"Password salvata per %s\n"
+"\n"
+"Connettersi ora?"
+
+#: modules/connect.py:732
+#, python-format
+msgid "Enter password for: %s"
+msgstr "Inserisci la password per: %s"
+
+#: modules/connect.py:733
+msgid "WiFi Password"
+msgstr "Password WiFi"
+
+#: modules/connect.py:808
+msgid "Disconnected"
+msgstr "Disconnesso"
+
+#: modules/connect.py:811
+msgid "Error disconnecting"
+msgstr "Errore durante la disconnessione"
+
+#: modules/connect.py:822
+msgid "Network forgotten!"
+msgstr "Rete dimenticata!"
+
+#: modules/connect.py:841
+#, python-brace-format
+msgid "Forgotten network: {}"
+msgstr "Rete dimenticata: {}"
+
+#: modules/connect.py:844 modules/speedtest.py:145 modules/tools.py:763
+#, python-brace-format
+msgid "Error: {}"
+msgstr "Errore: {}"
+
+#: modules/connect.py:862
+#, python-brace-format
+msgid "Connected: {} | Signal: {} dBm | IP: {}"
+msgstr "Connesso: {} | Segnale: {} dBm | IP: {}"
+
+#: modules/connect.py:865 modules/connect.py:1096 modules/connect.py:1113
+msgid "Not connected to any network"
+msgstr "Non connesso a nessuna rete"
+
+#: modules/connect.py:868
+#, python-brace-format
+msgid "Status check failed: {}"
+msgstr "Controllo dello stato non riuscito: {}"
+
+#: modules/connect.py:888
+#, python-brace-format
+msgid "Network: {essid}"
+msgstr "Rete: {essid}"
+
+#: modules/connect.py:893
+#, python-brace-format
+msgid "Frequency: {frequency}"
+msgstr "Frequenza: {frequency}"
+
+#: modules/connect.py:898
+#, python-brace-format
+msgid "Access Point: {ap}"
+msgstr "Punti di accesso: {ap}"
+
+#: modules/connect.py:903
+#, python-brace-format
+msgid "Bit Rate: {rate}"
+msgstr ""
+
+#: modules/connect.py:908
+#, python-brace-format
+msgid "Signal Level: {signal} dBm"
+msgstr "Livello Segnale: {signal} dBm"
+
+#: modules/connect.py:913
+#, python-brace-format
+msgid "Link Quality: {quality}"
+msgstr "Qualità Collegamento: {quality}"
+
+#: modules/connect.py:918
+#, python-brace-format
+msgid "Mode: {mode}"
+msgstr "Modo: {mode}"
+
+#: modules/connect.py:925
+#, python-brace-format
+msgid "IP Address: {ip}"
+msgstr "Indirizzo IP: {ip}"
+
+#: modules/connect.py:930
+#, python-brace-format
+msgid "MAC Address: {mac}"
+msgstr "Indirizzo MAC: {mac}"
+
+#: modules/connect.py:937
+#, python-brace-format
+msgid ""
+"Connection Details:\n"
+"\n"
+"{details}"
+msgstr ""
+"Dettagli di connessione:\n"
+"\n"
+"{details}"
+
+#: modules/connect.py:951
+msgid "No connection details available"
+msgstr "Nessun dettaglio di connessione disponibile"
+
+#: modules/connect.py:959
+#, python-brace-format
+msgid "Error getting connection details: {error}"
+msgstr "Errore durante l'ottenimento dei dettagli di connessione: {error}"
+
+#: modules/connect.py:1013
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+#: modules/connect.py:1014 modules/connect.py:1033
+msgid "Connection Info"
+msgstr "Informazioni di Connessione"
+
+#: modules/connect.py:1015 modules/connect.py:1031
+msgid "Edit Configuration"
+msgstr "Modifica Configurazione"
+
+#: modules/connect.py:1016 modules/connect.py:1034 modules/iwlist_tools.py:634
+msgid "Back"
+msgstr "Torna"
+
+#: modules/connect.py:1018
+#, python-format
+msgid "Connected to: %s"
+msgstr "Connesso a: %s"
+
+#: modules/connect.py:1027
+msgid "Edit Password"
+msgstr "Modifica Password"
+
+#: modules/connect.py:1029
+msgid "Enter Password"
+msgstr "Inserire Password"
+
+#: modules/connect.py:1032
+msgid "Forget Network"
+msgstr "Dimentica Rete"
+
+#: modules/connect.py:1036
+#, python-format
+msgid "Network: %s"
+msgstr "Rete: %s"
+
+#: modules/connect.py:1063
+msgid "Disconnecting..."
+msgstr "Disconnessione..."
+
+#: modules/connect.py:1086
+msgid "No network selected"
+msgstr "Nessuna Rete selezionata"
+
+#: modules/connect.py:1099 modules/detailed_info.py:202 modules/monitor.py:165
+#: modules/monitor.py:218 modules/monitor.py:292 modules/monitor.py:302
+#: modules/scanner.py:550 modules/tools.py:210
+msgid "Not connected"
+msgstr "Non connesso"
+
+#: modules/connect.py:1101
+msgid "?"
+msgstr ""
+
+#: modules/connect.py:1103
+msgid "No interface"
+msgstr "Nessuna interfaccia"
+
+#: modules/connect.py:1107
+#, python-brace-format
+msgid ""
+"Connected to: {essid}\n"
+"Signal: {quality} | IP: {ip}"
+msgstr ""
+"Connesso a: {essid}\n"
+"Segnale: {quality} | IP: {ip}"
+
+#: modules/detailed_info.py:58 modules/monitor.py:79 modules/scanner.py:84
+msgid "Refresh"
+msgstr "Aggiorna"
+
+#: modules/detailed_info.py:74
+#, python-brace-format
+msgid "Detailed Info - {}"
+msgstr "Informazioni dettagliate - {}"
+
+#: modules/detailed_info.py:105
+#, python-brace-format
+msgid "❌ Interface {} not found or not a WiFi interface\n"
+msgstr "❌ Interfaccia {} non trovata o non è un'interfaccia WiFi\n"
+
+#: modules/detailed_info.py:106
+#, python-brace-format
+msgid "Available interfaces: {}"
+msgstr "Interfacce disponibili: {}"
+
+#: modules/detailed_info.py:106
+msgid "None"
+msgstr ""
+
+#: modules/detailed_info.py:112
+#, python-brace-format
+msgid "📡 DETAILED WIFI INFORMATION - {}\n"
+msgstr "📡 INFORMAZIONI DETTAGLIATE SUL WIFI - {}\n"
+
+#: modules/detailed_info.py:118
+msgid "🔧 BASIC INTERFACE INFO\n"
+msgstr "🔧 INFORMAZIONI DI BASE SULL'INTERFACCIA\n"
+
+#: modules/detailed_info.py:127
+msgid "📶 WIRELESS INFORMATION\n"
+msgstr "📶 INFORMAZIONI WIRELESS \n"
+
+#: modules/detailed_info.py:136
+msgid "🔌 DRIVER & HARDWARE\n"
+msgstr "🔌 DRIVER E HARDWARE\n"
+
+#: modules/detailed_info.py:145
+msgid "📊 NETWORK STATISTICS\n"
+msgstr "📊 STATISTICHE RETE\n"
+
+#: modules/detailed_info.py:154
+msgid "🌐 AVAILABLE NETWORKS\n"
+msgstr "🌐 RETI DISPONIBILI\n"
+
+#: modules/detailed_info.py:176
+#, python-brace-format
+msgid ""
+"❌ Error getting detailed info:\n"
+"{}\n"
+"\n"
+msgstr ""
+"❌ Errore durante il recupero delle informazioni dettagliate:\n"
+"{}\n"
+"\n"
+
+#: modules/detailed_info.py:194 modules/detailed_info.py:254
+#, python-brace-format
+msgid "❌ Error: {}\n"
+msgstr "❌ Errore: {}\n"
+
+#: modules/detailed_info.py:198
+msgid "📡 Interface Type: WIRELESS\n"
+msgstr "📡 Tipo di interfaccia: WIRELESS\n"
+
+#: modules/detailed_info.py:203
+#, python-brace-format
+msgid "📡 ESSID: {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:208
+#, python-brace-format
+msgid "🔧 Mode: {}\n"
+msgstr "🔧 Modalità: {}\n"
+
+#: modules/detailed_info.py:213
+#, python-brace-format
+msgid "📶 Frequency: {}\n"
+msgstr "📶 Frequenza: {}\n"
+
+#: modules/detailed_info.py:218
+#, python-brace-format
+msgid "📊 Quality: {}\n"
+msgstr "📊 Qualità: {}\n"
+
+#: modules/detailed_info.py:223
+#, python-brace-format
+msgid "🚀 Bit Rate: {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:228
+#, python-brace-format
+msgid "⚡ TX Power: {}\n"
+msgstr "⚡ Potenza di trasmissione: {}\n"
+
+#: modules/detailed_info.py:233
+#, python-brace-format
+msgid "💾 Protocol: {}\n"
+msgstr "💾 Protocollo: {}\n"
+
+#: modules/detailed_info.py:237
+#, python-brace-format
+msgid "Wireless info error: {}"
+msgstr "Errore informazioni wireless: {}"
+
+#: modules/detailed_info.py:238 modules/detailed_info.py:280
+#: modules/detailed_info.py:323 modules/detailed_info.py:362
+#, python-brace-format
+msgid "❌ {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:259
+msgid "UP and active"
+msgstr "SU e attivo"
+
+#: modules/detailed_info.py:259
+msgid "DOWN"
+msgstr "GIÙ"
+
+#: modules/detailed_info.py:261
+#, python-brace-format
+msgid "{} Status: {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:265
+#, python-brace-format
+msgid "🔧 Interface: {}\n"
+msgstr "🔧 Interfaccia: {}\n"
+
+#: modules/detailed_info.py:269
+#, python-brace-format
+msgid "📟 MAC: {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:273 modules/detailed_info.py:274
+msgid "Wireless"
+msgstr ""
+
+#: modules/detailed_info.py:273
+msgid "Wired"
+msgstr "Cablata"
+
+#: modules/detailed_info.py:275
+#, python-brace-format
+msgid "{} Type: {} interface\n"
+msgstr ""
+
+#: modules/detailed_info.py:279
+#, python-brace-format
+msgid "Basic info error: {}"
+msgstr "Errore nelle informazioni di base: {}"
+
+#: modules/detailed_info.py:300
+#, python-brace-format
+msgid "💾 Driver: {}\n"
+msgstr "💾 Driver: {}\n"
+
+#: modules/detailed_info.py:303
+msgid "💾 Driver: Unknown\n"
+msgstr "💾 Driver: Sconosciuto\n"
+
+#: modules/detailed_info.py:310
+#, python-brace-format
+msgid "🔧 Module: {}\n"
+msgstr "🔧 Modulo: {}\n"
+
+#: modules/detailed_info.py:315
+msgid "📡 Type: Wireless interface\n"
+msgstr "📡 Tipo: Interfaccia wireless\n"
+
+#: modules/detailed_info.py:318
+msgid "🔌 Type: Wired interface\n"
+msgstr "🔌 Tipo: Interfaccia cablata\n"
+
+#: modules/detailed_info.py:322
+#, python-brace-format
+msgid "Driver info error: {}"
+msgstr "Errore informazioni driver: {}"
+
+#: modules/detailed_info.py:344
+#, python-brace-format
+msgid "⬇️  Received: {}\n"
+msgstr "⬇️  Ricevuti: {}\n"
+
+#: modules/detailed_info.py:355
+#, python-brace-format
+msgid "⬆️  Transmitted: {}\n"
+msgstr "⬆️  Transmessi: {}\n"
+
+#: modules/detailed_info.py:361
+#, python-brace-format
+msgid "Statistics error: {}"
+msgstr "Errore statistico: {}"
+
+#: modules/detailed_info.py:381
+#, python-brace-format
+msgid "Found {} networks:\n"
+msgstr "Trovate {} reti\n"
+
+#: modules/detailed_info.py:386 modules/diagnostics.py:352
+#: modules/iwlist_tools.py:204 modules/iwlist_tools.py:205
+#: modules/iwlist_tools.py:206 modules/iwlist_tools.py:207
+#: modules/iwlist_tools.py:208 modules/iwlist_tools.py:209
+#: modules/monitor.py:164 modules/monitor.py:166 modules/monitor.py:167
+#: modules/monitor.py:294 modules/monitor.py:306 modules/monitor.py:308
+#: modules/monitor.py:309 modules/monitor.py:322
+msgid "N/A"
+msgstr ""
+
+#: modules/detailed_info.py:393
+#, python-brace-format
+msgid "  {:2d}. {} {:20} | Signal: {:4} dBm ({}) | Channel: {}\n"
+msgstr ""
+
+#: modules/detailed_info.py:398
+#, python-brace-format
+msgid "  ... and {} more networks\n"
+msgstr "  ... e {} altre reti\n"
+
+#: modules/detailed_info.py:400
+msgid "No networks found or scan not supported\n"
+msgstr "Nessuna rete trovata o scansione non supportata\n"
+
+#: modules/detailed_info.py:404
+#, python-brace-format
+msgid "Scan error: {}"
+msgstr "Errore di scansione: {}"
+
+#: modules/detailed_info.py:405
+#, python-brace-format
+msgid "{}\n"
+msgstr ""
+
+#: modules/diagnostics.py:53 modules/speedtest_manager.py:75
+#: modules/speedtest_manager.py:106
+msgid "Full Test"
+msgstr "Test completo"
+
+#: modules/diagnostics.py:54 modules/speedtest_manager.py:74
+#: modules/speedtest_manager.py:105
+msgid "Quick Test"
+msgstr "Test rapido"
+
+#: modules/diagnostics.py:55
+msgid "Clear"
+msgstr "Pulire"
+
+#: modules/diagnostics.py:73
+msgid "WiFi Diagnostics"
+msgstr "Diagnostica WiFi"
+
+#: modules/diagnostics.py:84
+msgid "=== WiFi Diagnostics (System Commands Only) ===\n"
+msgstr "=== Diagnostica WiFi (solo comandi di sistema) ===\n"
+
+#: modules/diagnostics.py:85
+#, python-brace-format
+msgid ""
+"Test Type: {test_type}\n"
+"\n"
+msgstr ""
+"Tipo Test: {test_type}\n"
+"\n"
+
+#: modules/diagnostics.py:86
+msgid "Full Comprehensive Test"
+msgstr "Test completo e comprensivo"
+
+#: modules/diagnostics.py:86
+msgid "Quick System Check"
+msgstr "Controllo rapido del sistema"
+
+#: modules/diagnostics.py:92
+msgid "🔧 SYSTEM LEVEL DIAGNOSTICS\n"
+msgstr "🔧 DIAGNOSTICA A LIVELLO DI SISTEMA\n"
+
+#: modules/diagnostics.py:125
+#, python-brace-format
+msgid "All Network Interfaces: {interfaces}\n"
+msgstr "Tutte le interfacce di rete: {interfaces}\n"
+
+#: modules/diagnostics.py:126 modules/diagnostics.py:128
+msgid "None found"
+msgstr "Nessuno trovato"
+
+#: modules/diagnostics.py:127
+#, python-brace-format
+msgid ""
+"Wireless Interfaces: {interfaces}\n"
+"\n"
+msgstr ""
+"Interfacce wireless: {interfaces}\n"
+"\n"
+
+#: modules/diagnostics.py:133
+msgid "❌ CRITICAL: No WiFi interfaces detected!\n"
+msgstr "❌ CRITICO: Nessuna interfaccia WiFi rilevata!\n"
+
+#: modules/diagnostics.py:144
+#, python-brace-format
+msgid ""
+"\n"
+"🔍 DETAILED ANALYSIS: {interface}\n"
+msgstr ""
+"\n"
+"🔍 ANALISI DETTAGLIATA: {interface}\n"
+
+#: modules/diagnostics.py:184
+msgid ""
+"\n"
+"💡 SUMMARY & RECOMMENDATIONS\n"
+msgstr ""
+"\n"
+"💡 RIASSUNTO E RACCOMANDAZIONI\n"
+
+#: modules/diagnostics.py:194
+#, python-brace-format
+msgid ""
+"\n"
+"❌ DIAGNOSTIC ERROR: {error}\n"
+msgstr ""
+"\n"
+"❌ ERRORE DIAGNOSTICO: {error}\n"
+
+#: modules/diagnostics.py:229
+#, python-brace-format
+msgid "✅ Loaded WiFi modules: {modules}\n"
+msgstr "✅ Moduli WiFi caricati: {modules}\n"
+
+#: modules/diagnostics.py:231
+msgid "⚠️  No WiFi kernel modules detected\n"
+msgstr "⚠️ Nessun modulo kernel WiFi rilevato\n"
+
+#: modules/diagnostics.py:233
+#, python-brace-format
+msgid "❌ Kernel module check failed: {error}\n"
+msgstr "❌ Controllo del modulo kernel fallito: {error}\n"
+
+#: modules/diagnostics.py:248
+msgid "✅ USB WiFi adapters detected:\n"
+msgstr "✅ Adattatori WiFi USB rilevati:\n"
+
+#: modules/diagnostics.py:250
+#, python-brace-format
+msgid "   - {adapter}\n"
+msgstr ""
+
+#: modules/diagnostics.py:252
+msgid "ℹ️  No USB WiFi adapters found\n"
+msgstr "ℹ️ Nessun adattatore WiFi USB trovato\n"
+
+#: modules/diagnostics.py:254
+#, python-brace-format
+msgid "❌ USB device check failed: {error}\n"
+msgstr "❌ Controllo dispositivo USB fallito: {error}\n"
+
+#: modules/diagnostics.py:271
+#, python-brace-format
+msgid "✅ Available commands: {commands}\n"
+msgstr "✅ Comandi disponibili: {commands}\n"
+
+#: modules/diagnostics.py:273
+#, python-brace-format
+msgid "⚠️  Missing commands: {commands}\n"
+msgstr "⚠️ Comandi mancanti: {commands}\n"
+
+#: modules/diagnostics.py:284
+#, python-brace-format
+msgid "✅ Interface {interface}: UP and active\n"
+msgstr "✅ Interfaccia {interface}: ATTIVA e attiva\n"
+
+#: modules/diagnostics.py:286
+#, python-brace-format
+msgid "⚠️  Interface {interface}: DOWN (needs activation)\n"
+msgstr "⚠️ Interfaccia {interface}: GIÙ (necessita di attivazione)\n"
+
+#: modules/diagnostics.py:288
+#, python-brace-format
+msgid "❌ Interface {interface}: UNKNOWN STATE\n"
+msgstr "❌ Interfaccia {interface}: STATO SCONOSCIUTO\n"
+
+#: modules/diagnostics.py:293
+#, python-brace-format
+msgid "   MAC Address: {mac}\n"
+msgstr "   Indirizzo MAC: {mac}\n"
+
+#: modules/diagnostics.py:296
+#, python-brace-format
+msgid "❌ Interface {interface}: NOT FOUND\n"
+msgstr "❌ Interfaccia {interface}: NON TROVATA\n"
+
+#: modules/diagnostics.py:298
+#, python-brace-format
+msgid "❌ Interface check failed: {error}\n"
+msgstr "❌ Controllo dell'interfaccia fallito: {error}\n"
+
+#: modules/diagnostics.py:312
+#, python-brace-format
+msgid "   Driver: {driver}\n"
+msgstr ""
+
+#: modules/diagnostics.py:314
+msgid "   Driver: Unknown\n"
+msgstr ""
+
+#: modules/diagnostics.py:316
+#, python-brace-format
+msgid "   Driver check failed: {error}\n"
+msgstr "   Controllo Driver fallito: {error}\n"
+
+#: modules/diagnostics.py:332
+#, python-brace-format
+msgid "📶 ESSID: {essid}\n"
+msgstr ""
+
+#: modules/diagnostics.py:335
+msgid "📶 ESSID: Not connected\n"
+msgstr "📶 ESSID: Non connesso\n"
+
+#: modules/diagnostics.py:338
+#, python-brace-format
+msgid "❌ ESSID check: {error}\n"
+msgstr "❌ Controllo ESSID: {error}\n"
+
+#: modules/diagnostics.py:353
+#, python-brace-format
+msgid "📊 Signal: {quality}% quality, {signal} dBm\n"
+msgstr "📊 Segnale: {quality}% qualità, {signal} dBm\n"
+
+#: modules/diagnostics.py:356
+msgid "📊 Signal: No quality data available\n"
+msgstr "📊 Segnale: Nessun dato di qualità disponibile\n"
+
+#: modules/diagnostics.py:358
+#, python-brace-format
+msgid "❌ Signal check: {error}\n"
+msgstr "❌ Controllo del segnale: {error}\n"
+
+#: modules/diagnostics.py:365
+#, python-brace-format
+msgid "🔧 Mode: {mode}\n"
+msgstr "🔧 Modalità: {mode}\n"
+
+#: modules/diagnostics.py:367
+msgid "🔧 Mode: Unknown\n"
+msgstr "🔧 Modalità: Sconosciuta\n"
+
+#: modules/diagnostics.py:369
+#, python-brace-format
+msgid "❌ Mode check: {error}\n"
+msgstr "❌ Controllo della modalità: {error}\n"
+
+#: modules/diagnostics.py:376
+msgid ""
+"\n"
+"   🔬 ADVANCED TESTS:\n"
+msgstr ""
+"\n"
+"   🔬 TEST AVANZATI:\n"
+
+#: modules/diagnostics.py:379
+msgid "Frequency/Channel"
+msgstr "Frequenza/Canale"
+
+#: modules/diagnostics.py:380
+msgid "Bitrate"
+msgstr ""
+
+#: modules/diagnostics.py:382 modules/iwconfig.py:263
+msgid "Access Point"
+msgstr "Punto di accesso"
+
+#: modules/diagnostics.py:389
+#, python-brace-format
+msgid "   ✅ {test}: {output}\n"
+msgstr ""
+
+#: modules/diagnostics.py:391
+#, python-brace-format
+msgid "   ⚠️  {test}: No data\n"
+msgstr ""
+
+#: modules/diagnostics.py:393
+#, python-brace-format
+msgid ""
+"   ❌ {test}: Failed\n"
+"Error: {error}"
+msgstr ""
+"    ❌ {test}: fallito\n"
+"Errore: {error}"
+
+#: modules/diagnostics.py:400
+msgid ""
+"\n"
+"   🚀 PERFORMANCE TESTS:\n"
+msgstr ""
+"\n"
+"   🚀 TEST DI PRESTAZIONE:\n"
+
+#: modules/diagnostics.py:408
+#, python-brace-format
+msgid "   📡 Scan: Found {count} networks\n"
+msgstr "   📡 Scansione: trovate {count} reti\n"
+
+#: modules/diagnostics.py:411
+msgid "   ⚠️  Scan: Interface busy (connected to network)\n"
+msgstr "   ⚠️  Scansione: Interfaccia occupata (connesso alla rete)\n"
+
+#: modules/diagnostics.py:413 modules/diagnostics.py:415
+#, python-brace-format
+msgid "   ❌ Scan test: {error}\n"
+msgstr "   ❌ Test di scansione: {error}\n"
+
+#: modules/diagnostics.py:422
+#, python-brace-format
+msgid "   🌐 Connectivity: IP {ip} - ONLINE\n"
+msgstr "   🌐 Connectività: IP {ip} - ONLINE\n"
+
+#: modules/diagnostics.py:424
+msgid "   🌐 Connectivity: No IP address - OFFLINE\n"
+msgstr "   🌐 Connettività: Nessun indirizzo IP - OFFLINE\n"
+
+#: modules/diagnostics.py:426
+msgid "   🌐 Connectivity: Unknown status\n"
+msgstr "   🌐 Connettività: Stato sconosciuto\n"
+
+#: modules/diagnostics.py:433
+msgid ""
+"\n"
+"🔧 POSSIBLE SOLUTIONS:\n"
+msgstr ""
+"\n"
+"🔧 POSSIBILI SOLUZIONI:\n"
+
+#: modules/diagnostics.py:436
+msgid "1. Check if WiFi adapter is properly connected\n"
+msgstr "1. Verificare che l'adattatore WiFi sia collegato correttamente\n"
+
+#: modules/diagnostics.py:437
+msgid "2. Verify WiFi adapter is supported by your receiver\n"
+msgstr "2. Verifica che l'adattatore WiFi sia supportato dal tuo ricevitore\n"
+
+#: modules/diagnostics.py:438
+msgid "3. Try different USB port for USB WiFi adapters\n"
+msgstr "3. Prova una porta USB diversa per gli adattatori WiFi USB\n"
+
+#: modules/diagnostics.py:439
+msgid "4. Check if WiFi drivers are installed\n"
+msgstr "4. Verificare se i driver WiFi sono installati\n"
+
+#: modules/diagnostics.py:440
+msgid "5. Restart the receiver and try again\n"
+msgstr "5. Riavviare il ricevitore e riprovare\n"
+
+#: modules/diagnostics.py:443
+msgid "✅ All systems operational\n"
+msgstr "✅ Tutti i sistemi operativi\n"
+
+#: modules/diagnostics.py:444
+msgid "💡 Tips:\n"
+msgstr "💡 Suggerimenti:\n"
+
+#: modules/diagnostics.py:445
+msgid "   • Monitor signal strength for best performance\n"
+msgstr "   • Monitorare la potenza del segnale per prestazioni ottimali\n"
+
+#: modules/diagnostics.py:446
+msgid "   • Keep drivers updated\n"
+msgstr " • Mantenere aggiornati i driver\n"
+
+#: modules/diagnostics.py:447
+msgid "   • Use 5GHz band for less interference\n"
+msgstr "   • Utilizzare la banda a 5 GHz per ridurre le interferenze\n"
+
+#: modules/diagnostics.py:455
+msgid "✅ SYSTEM STATUS: WiFi hardware detected and functional\n"
+msgstr "✅ STATO DEL SISTEMA: Hardware WiFi rilevato e funzionante\n"
+
+#: modules/diagnostics.py:456
+msgid "🔧 METHOD: Using system commands (no root required)\n"
+msgstr "🔧 METODO: Utilizzo dei comandi di sistema (non è richiesto il root)\n"
+
+#: modules/diagnostics.py:457
+msgid "💡 All basic diagnostics available\n"
+msgstr "💡 Tutte le diagnosi di base disponibili\n"
+
+#: modules/diagnostics.py:459
+msgid "❌ SYSTEM STATUS: No WiFi interfaces detected\n"
+msgstr ""
+"❌ STATO DEL SISTEMA: Nessuna interfaccia WiFi rilevata\n"
+"a\n"
+
+#: modules/diagnostics.py:460
+msgid "🚨 Check hardware connection and drivers\n"
+msgstr "🚨 Controlla la connessione hardware e i driver\n"
+
+#: modules/iwconfig.py:243
+#, python-format
+msgid ""
+"ESSID:\"%s\"  \n"
+"          "
+msgstr ""
+
+#: modules/iwconfig.py:245
+msgid ""
+"ESSID:off/any  \n"
+"          "
+msgstr ""
+
+#: modules/iwconfig.py:248
+msgid "Mode:"
+msgstr "Modalità:"
+
+#: modules/iwconfig.py:250
+msgid "  Frequency:"
+msgstr "  Frequenza:"
+
+#: modules/iwconfig.py:261
+msgid "Cell"
+msgstr ""
+
+#: modules/iwconfig.py:266
+msgid "Not-Associated"
+msgstr "Non associato"
+
+#: modules/iwconfig.py:267
+msgid "  "
+msgstr ""
+
+#: modules/iwconfig.py:267
+msgid ": "
+msgstr ""
+
+#: modules/iwconfig.py:267
+msgid "   "
+msgstr ""
+
+#: modules/iwconfig.py:321
+#, python-format
+msgid "Link Quality:%s/100  "
+msgstr "Qualità del collegamento:%s/100 "
+
+#: modules/iwconfig.py:322
+#, python-format
+msgid "Signal level:%sdBm  "
+msgstr "Livello Segnale:%sdBm  "
+
+#: modules/iwconfig.py:323
+#, python-format
+msgid "Noise level:%sdBm"
+msgstr "Livello di rumore:%sdBm"
+
+#: modules/iwconfig.py:327
+#, python-format
+msgid "Rx invalid nwid:%s  "
+msgstr "Riicezione non valida nwid:%s "
+
+#: modules/iwconfig.py:328
+#, python-format
+msgid "Rx invalid crypt:%s  "
+msgstr "Ricezione crittografia non valida:%s "
+
+#: modules/iwconfig.py:329
+#, python-format
+msgid "Rx invalid frag:%s"
+msgstr "Frammento Rx non valido:%s"
+
+#: modules/iwconfig.py:333
+#, python-format
+msgid "Tx excessive retries:%s  "
+msgstr "Numero eccessivo di tentativi di trasmissione:%s "
+
+#: modules/iwconfig.py:334
+#, python-format
+msgid "Invalid misc:%s   "
+msgstr "Misc non valido:%s "
+
+#: modules/iwconfig.py:335
+#, python-format
+msgid "Missed beacon:%s"
+msgstr "Segnale mancato:%s"
+
+#: modules/iwlist.py:59 modules/iwlist_tools.py:68
+msgid "Detailed network scanning"
+msgstr "Scansione dettagliata della rete"
+
+#: modules/iwlist.py:60 modules/iwlist_tools.py:69
+msgid "Available frequencies/channels"
+msgstr "Frequenze/canali disponibili"
+
+#: modules/iwlist.py:61 modules/iwlist_tools.py:70
+msgid "Supported bit rates"
+msgstr "Bit Rates supportato"
+
+#: modules/iwlist.py:62 modules/iwlist_tools.py:71
+msgid "Encryption keys and security"
+msgstr "Chiavi di crittografia e sicurezza"
+
+#: modules/iwlist.py:63 modules/iwlist_tools.py:72
+msgid "Power management settings"
+msgstr "Impostazioni di gestione dell'alimentazione"
+
+#: modules/iwlist.py:64 modules/iwlist_tools.py:73
+msgid "Retry limits and lifetime"
+msgstr "Limiti di ripetizione e durata"
+
+#: modules/iwlist.py:65 modules/iwlist_tools.py:74
+msgid "List of access points/peers"
+msgstr "Elenco dei punti di accesso/peer"
+
+#: modules/iwlist.py:69
+msgid "Select a tool to view detailed information"
+msgstr "Seleziona uno strumento per visualizzare informazioni dettagliate"
+
+#: modules/iwlist.py:84
+msgid "Advanced WiFi Tools"
+msgstr "Strumenti WiFi Avanzati"
+
+#: modules/iwlist.py:130
+msgid "Tool not available"
+msgstr "Strumento non disponibile"
+
+#: modules/iwlist.py:133
+#, python-brace-format
+msgid "Error running {tool}: {error}"
+msgstr "Errore durante l'esecuzione di {tool}: {error}"
+
+#: modules/iwlist.py:171 modules/iwlist.py:539
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  Interface doesn't support scanning.\n"
+"\n"
+msgstr ""
+"{interface:<8.16} L'interfaccia non supporta la scansione.\n"
+"\n"
+
+#: modules/iwlist.py:183 modules/iwlist.py:554
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  Interface doesn't support scanning : {error}\n"
+"\n"
+msgstr ""
+"{interface:<8.16} L'interfaccia non supporta la scansione: {error}\n"
+"\n"
+
+#: modules/iwlist.py:219
+msgid "off"
+msgstr ""
+
+#: modules/iwlist.py:221
+msgid "on"
+msgstr ""
+
+#: modules/iwlist.py:233 modules/iwlist.py:238
+msgid "                    Bit Rates:"
+msgstr ""
+
+#: modules/iwlist.py:233 modules/iwlist.py:238
+msgid "                              "
+msgstr ""
+
+#: modules/iwlist.py:258
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  no frequency information.\n"
+"\n"
+msgstr ""
+
+#: modules/iwlist.py:270
+msgid "Frequency"
+msgstr "Frequenza"
+
+#: modules/iwlist.py:295
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  no bit-rate information.\n"
+"\n"
+msgstr ""
+"{interface:<8.16} nessuna informazione sul bitrate.\n"
+"\n"
+
+#: modules/iwlist.py:343
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  no encryption keys information.\n"
+"\n"
+msgstr ""
+"{interface:<8.16} nessuna informazione sulle chiavi di crittografia.\n"
+"\n"
+
+#: modules/iwlist.py:350
+msgid " bits"
+msgstr ""
+
+#: modules/iwlist.py:396
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  no power management information.\n"
+"\n"
+msgstr ""
+"{interface:<8.16} nessuna informazione sulla gestione dell'alimentazione.\n"
+
+#: modules/iwlist.py:474
+#, python-brace-format
+msgid ""
+"{interface:<8.16}  no retry limit/lifetime information.\n"
+"\n"
+msgstr ""
+
+#: modules/iwlist.py:480
+#, python-brace-format
+msgid "Auto  limit    ;  min limit:{limit}"
+msgstr ""
+
+#: modules/iwlist.py:482
+#, python-brace-format
+msgid "Fixed limit    ;  min limit:{limit}"
+msgstr ""
+
+#: modules/iwlist.py:492
+#, python-brace-format
+msgid "Fixed lifetime ;  min lifetime:{lifetime}"
+msgstr ""
+
+#: modules/iwlist.py:507
+msgid "lifetime"
+msgstr ""
+
+#: modules/iwlist.py:509
+msgid "limit"
+msgstr "limite"
+
+#: modules/iwlist.py:510
+msgid "                 "
+msgstr ""
+
+#: modules/iwlist.py:512
+#, python-brace-format
+msgid " min {type}:{value}"
+msgstr ""
+
+#: modules/iwlist.py:514
+#, python-brace-format
+msgid " max {type}:{value}"
+msgstr ""
+
+#: modules/iwlist.py:516
+#, python-brace-format
+msgid " short {type}:{value}"
+msgstr ""
+
+#: modules/iwlist.py:518
+#, python-brace-format
+msgid " long {type}:{value}"
+msgstr ""
+
+#: modules/iwlist_tools.py:62
+msgid "Executing tool..."
+msgstr "Esecuzione dello strumento..."
+
+#: modules/iwlist_tools.py:75
+msgid "Advanced WiFi Configuration"
+msgstr "Configurazione WiFi avanzata"
+
+#: modules/iwlist_tools.py:76
+msgid "Restart wireless interface"
+msgstr "Riavvio interfaccia wireless"
+
+#: modules/iwlist_tools.py:77
+msgid "Reload kernel WiFi modules"
+msgstr "Ricarica i moduli WiFi del kernel"
+
+#: modules/iwlist_tools.py:78
+msgid "Check system logs for WiFi errors"
+msgstr "Controllare i registri di sistema per Errori WIFI"
+
+#: modules/iwlist_tools.py:132
+#, python-brace-format
+msgid "Tool not implemented: {}"
+msgstr "Strumento non ancora implementato: {}"
+
+#: modules/iwlist_tools.py:151
+msgid "Scan completed."
+msgstr "Scansione completata."
+
+#: modules/iwlist_tools.py:152
+msgid "Channel info displayed."
+msgstr "Informazioni sul canale visualizzate."
+
+#: modules/iwlist_tools.py:153
+msgid "Bitrate info displayed."
+msgstr "Informazioni sul bitrate visualizzate."
+
+#: modules/iwlist_tools.py:154
+msgid "Encryption info displayed."
+msgstr "Vengono visualizzate le informazioni sulla crittografia."
+
+#: modules/iwlist_tools.py:155
+msgid "Power management info displayed."
+msgstr ""
+"Vengono visualizzate le informazioni sulla gestione dell'alimentazione."
+
+#: modules/iwlist_tools.py:156
+msgid "Retry limits info displayed."
+msgstr "Vengono visualizzate le informazioni sui limiti di ripetizione."
+
+#: modules/iwlist_tools.py:157
+msgid "Access points info displayed."
+msgstr "Informazioni sui punti di accesso visualizzate."
+
+#: modules/iwlist_tools.py:158
+msgid "Advanced configuration completed."
+msgstr "Configurazione avanzata completata."
+
+#: modules/iwlist_tools.py:159
+msgid "Interface restarted."
+msgstr "Interfaccia riavviata."
+
+#: modules/iwlist_tools.py:160
+msgid "Modules reloaded."
+msgstr "Moduli ricaricati."
+
+#: modules/iwlist_tools.py:161
+msgid "Logs checked."
+msgstr "Registri controllati."
+
+#: modules/iwlist_tools.py:164
+msgid "Operation completed."
+msgstr "Operazione completata."
+
+#: modules/iwlist_tools.py:178
+msgid "Advanced Scan Results"
+msgstr "Risultati Scansione  Avanzata"
+
+#: modules/iwlist_tools.py:200
+msgid ""
+"=== ADVANCED SCAN RESULTS ===\n"
+"\n"
+msgstr ""
+"=== RISULTATI DELLA SCANSIONE AVANZATA ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:201
+#, python-format
+msgid ""
+"Found %d networks\n"
+"\n"
+msgstr ""
+"Trovate %d reti\n"
+"\n"
+
+#: modules/iwlist_tools.py:203
+#, python-format
+msgid "Network %d:\n"
+msgstr "Rete %d:\n"
+
+#: modules/iwlist_tools.py:204
+#, python-format
+msgid "  ESSID: %s\n"
+msgstr ""
+
+#: modules/iwlist_tools.py:205
+#, python-format
+msgid "  MAC: %s\n"
+msgstr ""
+
+#: modules/iwlist_tools.py:206
+#, python-format
+msgid "  Channel: %s\n"
+msgstr "  Canale: %s\n"
+
+#: modules/iwlist_tools.py:207
+#, python-format
+msgid "  Frequency: %s\n"
+msgstr "  Frequenza: %s\n"
+
+#: modules/iwlist_tools.py:208
+#, python-format
+msgid "  Quality: %s\n"
+msgstr "  Qualità: %s\n"
+
+#: modules/iwlist_tools.py:209
+#, python-format
+msgid "  Signal: %s\n"
+msgstr "  Segnale: %s\n"
+
+#: modules/iwlist_tools.py:210
+#, python-format
+msgid "  Encryption: %s\n"
+msgstr "  Crittografia: %s\n"
+
+#: modules/iwlist_tools.py:210 modules/scanner.py:188 modules/scanner.py:271
+#: modules/scanner.py:436
+msgid "Yes"
+msgstr "Si"
+
+#: modules/iwlist_tools.py:210 modules/scanner.py:188 modules/scanner.py:271
+#: modules/scanner.py:436
+msgid "No"
+msgstr ""
+
+#: modules/iwlist_tools.py:216
+msgid "Getting channel information..."
+msgstr "Ottenimento informazioni sul canale..."
+
+#: modules/iwlist_tools.py:220
+msgid ""
+"=== CHANNEL INFORMATION ===\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI SUL CANALE ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:222
+#, python-format
+msgid ""
+"Frequency Bands:\n"
+"%s\n"
+msgstr ""
+"Bande di frequenza:\n"
+"%s\n"
+
+#: modules/iwlist_tools.py:224
+msgid "Frequency information not available\n"
+msgstr "Informazioni sulla frequenza non disponibili\n"
+
+#: modules/iwlist_tools.py:236
+#, python-brace-format
+msgid "Error getting channel information: {}"
+msgstr "Errore durante il recupero delle informazioni sul canale: {}"
+
+#: modules/iwlist_tools.py:242
+msgid "Getting bitrate information..."
+msgstr "Ottenimento informazioni sul bitrate..."
+
+#: modules/iwlist_tools.py:246
+msgid ""
+"=== BITRATE INFORMATION ===\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI SUL BITRATE ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:248
+#, python-format
+msgid ""
+"Supported Bitrates:\n"
+"%s\n"
+msgstr ""
+"Bitrate supportati:\n"
+"%s\n"
+
+#: modules/iwlist_tools.py:250
+msgid "Bitrate information not available\n"
+msgstr "Informazioni sul bitrate non disponibili\n"
+
+#: modules/iwlist_tools.py:262
+#, python-brace-format
+msgid "Error getting bitrate information: {}"
+msgstr "Errore durante l'acquisizione delle informazioni sul bitrate: {}"
+
+#: modules/iwlist_tools.py:268
+msgid "Getting encryption information..."
+msgstr "Ottenimento delle informazioni sulla crittografia..."
+
+#: modules/iwlist_tools.py:272
+msgid ""
+"=== ENCRYPTION INFORMATION ===\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI DI CRITTOGRAFIA ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:274
+#, python-format
+msgid ""
+"Authentication:\n"
+"%s\n"
+msgstr ""
+"Autenticazione:\n"
+"%s\n"
+
+#: modules/iwlist_tools.py:276
+msgid "Encryption information not available\n"
+msgstr "Informazioni sulla crittografia non disponibili\n"
+
+#: modules/iwlist_tools.py:288
+#, python-brace-format
+msgid "Error getting encryption information: {}"
+msgstr "Errore durante il recupero delle informazioni di crittografia: {}"
+
+#: modules/iwlist_tools.py:294
+msgid "Getting power management information..."
+msgstr "Ottenimento di informazioni sulla gestione dell'alimentazione..."
+
+#: modules/iwlist_tools.py:298
+msgid ""
+"=== POWER MANAGEMENT ===\n"
+"\n"
+msgstr ""
+"=== GESTIONE DELL'ENERGIA ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:302
+msgid "Power management information not available\n"
+msgstr "Informazioni sulla gestione dell'alimentazione non disponibili\n"
+
+#: modules/iwlist_tools.py:314
+#, python-brace-format
+msgid "Error getting power information: {}"
+msgstr "Errore durante il recupero delle informazioni sull'alimentazione: {}"
+
+#: modules/iwlist_tools.py:320
+msgid "Getting retry information..."
+msgstr "Ottenimento delle informazioni per un nuovo tentativo..."
+
+#: modules/iwlist_tools.py:324
+msgid ""
+"=== RETRY LIMITS ===\n"
+"\n"
+msgstr ""
+"=== LIMITI DI RIPETIZIONE ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:328
+msgid "Retry limit information not available\n"
+msgstr "Informazioni sul limite di tentativi non disponibili\n"
+
+#: modules/iwlist_tools.py:340
+#, python-brace-format
+msgid "Error getting retry information: {}"
+msgstr ""
+"Errore durante l'ottenimento delle informazioni per il nuovo tentativo: {}"
+
+#: modules/iwlist_tools.py:346
+msgid "Getting access point information..."
+msgstr "Ottenimento delle informazioni sul punto di accesso..."
+
+#: modules/iwlist_tools.py:350
+msgid ""
+"=== ACCESS POINTS / PEERS ===\n"
+"\n"
+msgstr ""
+"=== PUNTI DI ACCESSO / PEER ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:354
+msgid "No station/peer information available\n"
+msgstr "Nessuna informazione disponibile su stazione/peer\n"
+
+#: modules/iwlist_tools.py:366
+#, python-brace-format
+msgid "Error getting AP information: {}"
+msgstr "Errore durante l'acquisizione delle informazioni AP: {}"
+
+#: modules/iwlist_tools.py:387
+msgid ""
+"Select a tool from the menu to get detailed information about WiFi "
+"configuration and status."
+msgstr ""
+"Seleziona uno strumento dal menu per ottenere informazioni dettagliate sulla "
+"configurazione e sullo stato del WiFi."
+
+#: modules/iwlist_tools.py:395
+#, python-format
+msgid "Restart WiFi interface %s?"
+msgstr "Riavvio interfaccia WiFi %s?"
+
+#: modules/iwlist_tools.py:402
+msgid "Restarting interface..."
+msgstr "Riavvio dell'interfaccia.."
+
+#: modules/iwlist_tools.py:409
+msgid "Interface restarted successfully"
+msgstr "Interfaccia riavviata correttamente"
+
+#: modules/iwlist_tools.py:425
+msgid ""
+"Reload WiFi kernel modules?\n"
+"This will temporarily disconnect all WiFi."
+msgstr ""
+"Ricaricare i moduli del kernel WiFi?\n"
+"Questo disconnetterà temporaneamente tutte le reti WiFi."
+
+#: modules/iwlist_tools.py:431
+msgid "Checking system logs..."
+msgstr "Controllo dei log di sistema..."
+
+#: modules/iwlist_tools.py:437
+msgid ""
+"=== SYSTEM LOGS - WIFI ERRORS ===\n"
+"\n"
+msgstr ""
+"=== REGISTRI DI SISTEMA - ERRORI WIFI ===\n"
+"\n"
+
+#: modules/iwlist_tools.py:439
+msgid "Kernel Messages (dmesg):\n"
+msgstr "Messaggi del kernel (dmesg):\n"
+
+#: modules/iwlist_tools.py:443
+msgid ""
+"No WiFi messages in dmesg\n"
+"\n"
+msgstr ""
+"Nessun messaggio WiFi in dmesg\n"
+"\n"
+
+#: modules/iwlist_tools.py:444
+msgid "System Logs:\n"
+msgstr "Registri di sistema:\n"
+
+#: modules/iwlist_tools.py:448
+msgid "No WiFi messages in system logs"
+msgstr "Nessun messaggio WiFi nei registri di sistema"
+
+#: modules/iwlist_tools.py:452
+msgid "System Logs"
+msgstr "Registri di sistema"
+
+#: modules/iwlist_tools.py:482
+msgid "Managed (Client)"
+msgstr "Gestione (Client)"
+
+#: modules/iwlist_tools.py:483
+msgid "Ad-Hoc"
+msgstr ""
+
+#: modules/iwlist_tools.py:484
+msgid "Master (AP)"
+msgstr ""
+
+#: modules/iwlist_tools.py:486 modules/iwlist_tools.py:490
+#: modules/iwlist_tools.py:496
+msgid "Auto"
+msgstr ""
+
+#: modules/iwlist_tools.py:491 modules/tools.py:227
+#, python-brace-format
+msgid "Channel {}"
+msgstr "Canale {}"
+
+#: modules/iwlist_tools.py:497
+msgid "1 dBm (Min)"
+msgstr ""
+
+#: modules/iwlist_tools.py:498
+msgid "5 dBm"
+msgstr ""
+
+#: modules/iwlist_tools.py:499
+msgid "10 dBm"
+msgstr ""
+
+#: modules/iwlist_tools.py:500
+msgid "15 dBm"
+msgstr ""
+
+#: modules/iwlist_tools.py:501
+msgid "20 dBm (Max)"
+msgstr ""
+
+#: modules/iwlist_tools.py:510
+msgid "Advanced WiFi configuration settings"
+msgstr "Configurazione WiFi Avanzata"
+
+#: modules/iwlist_tools.py:512
+msgid "Apply"
+msgstr "Applica"
+
+#: modules/iwlist_tools.py:514
+msgid "Help"
+msgstr "Aiuto"
+
+#: modules/iwlist_tools.py:526
+#, python-brace-format
+msgid "Advanced Config - {}"
+msgstr "Configurazione avanzata - {}"
+
+#: modules/iwlist_tools.py:567
+msgid "Settings applied successfully"
+msgstr "Impostazioni applicate correttamente"
+
+#: modules/iwlist_tools.py:612
+msgid ""
+"Advanced WiFi Configuration:\n"
+"\n"
+"Operation Mode: Network operation mode\n"
+"Channel: WiFi channel selection\n"
+"TX Power: Transmission power level\n"
+"\n"
+"Warning: Incorrect settings may degrade performance!"
+msgstr ""
+"Configurazione WiFi avanzata:\n"
+"\n"
+"Modalità operativa: Modalità di funzionamento in rete\n"
+"Canale: Selezione del canale WiFi\n"
+"Potenza TX: Livello di potenza di trasmissione\n"
+"\n"
+"Attenzione: Impostazioni errate potrebbero compromettere le prestazioni!"
+
+#: modules/monitor.py:73 modules/monitor.py:327
+msgid "Signal: N/A"
+msgstr "Segnale: N/A"
+
+#: modules/monitor.py:77 modules/monitor.py:111
+msgid "Start"
+msgstr "Inizio"
+
+#: modules/monitor.py:78
+msgid "Stop"
+msgstr "Ferma"
+
+#: modules/monitor.py:94
+msgid "WiFi Signal Monitor"
+msgstr "Monitor del segnale WiFi"
+
+#: modules/monitor.py:106
+msgid "Pause"
+msgstr "Pausa"
+
+#: modules/monitor.py:125
+#, python-brace-format
+msgid "Quality: {}%"
+msgstr "Qualità: {}%"
+
+#: modules/monitor.py:151 modules/monitor.py:177
+#, python-brace-format
+msgid "Signal: {} dBm"
+msgstr "Segnale: {} dBm"
+
+#: modules/monitor.py:164 modules/monitor.py:322
+#, python-brace-format
+msgid "Interface: {}"
+msgstr "Interfaccia {}"
+
+#: modules/monitor.py:165
+#, python-brace-format
+msgid "ESSID: {}"
+msgstr ""
+
+#: modules/monitor.py:166
+#, python-brace-format
+msgid "IP: {}"
+msgstr ""
+
+#: modules/monitor.py:167
+#, python-brace-format
+msgid "MAC: {}"
+msgstr ""
+
+#: modules/monitor.py:176
+#, python-brace-format
+msgid "Quality: {}% ({})"
+msgstr "Qualità: {}% ({})"
+
+#: modules/monitor.py:191
+msgid "No WiFi connection data available"
+msgstr "Nessun dato di connessione WiFi disponibile"
+
+#: modules/monitor.py:195
+#, python-brace-format
+msgid "Monitoring error: {}"
+msgstr "Errore di monitoraggio: {}"
+
+#: modules/monitor.py:324
+msgid "IP: N/A"
+msgstr ""
+
+#: modules/monitor.py:325
+msgid "MAC: N/A"
+msgstr ""
+
+#: modules/monitor.py:326
+msgid "Quality: N/A"
+msgstr "Qualità: N/A"
+
+#: modules/scanner.py:85 modules/speedtest_manager.py:76
+#: modules/speedtest_manager.py:107
+msgid "Details"
+msgstr "Dettagli"
+
+#: modules/scanner.py:108
+msgid "WiFi Scanner"
+msgstr "Scanner WiFi"
+
+#: modules/scanner.py:118
+msgid "Scanning for WiFi networks..."
+msgstr "Scansione delle reti WiFi in corso..."
+
+#: modules/scanner.py:134
+msgid "No WiFi interfaces found\n"
+msgstr "Nessuna interfaccia WiFi trovata\n"
+
+#: modules/scanner.py:144
+msgid ""
+"\n"
+"[INFO] pythonwifi not available, using iwlist\n"
+msgstr ""
+"\n"
+"[INFO] pythonwifi non disponibile, utilizzo iwlist\n"
+
+#: modules/scanner.py:161
+#, python-brace-format
+msgid "Scan error: {}\n"
+msgstr "Errore di scansione: {}\n"
+
+#: modules/scanner.py:163
+msgid "Scan error: "
+msgstr "Errore scansione: "
+
+#: modules/scanner.py:169
+msgid ""
+"\n"
+"=== SCAN WITH IWLIST ===\n"
+msgstr ""
+"\n"
+"=== SCANSIONA CON IWLIST ===\n"
+
+#: modules/scanner.py:193 modules/scanner.py:442
+#, python-brace-format
+msgid ""
+"{index:2d}. {essid:20} | Quality: {quality:3}% ({signal_quality}) | Signal: "
+"{signal:4} dBm | Channel: {channel} | Encrypted: {encrypted}\n"
+msgstr ""
+"{index:2d}. {essid:20} | Qualità: {quality:3}% ({signal_quality}) | Segnale: "
+"{signal:4} dBm | Canale: {channel} | Crittografato: {encrypted}\n"
+
+#: modules/scanner.py:207
+#, python-brace-format
+msgid "   iwlist timeout on {}\n"
+msgstr "   timeout iwlist su {}\n"
+
+#: modules/scanner.py:209
+#, python-brace-format
+msgid "   iwlist error on {interface}: {error}\n"
+msgstr "   errore iwlist su {interface}: {error}\n"
+
+#: modules/scanner.py:211
+#, python-brace-format
+msgid "   iwlist exception on {interface}: {error}\n"
+msgstr "   eccezione iwlist su {interface}: {error}\n"
+
+#: modules/scanner.py:214
+msgid "   No networks found with iwlist\n"
+msgstr "   Nessuna rete trovata con iwlist\n"
+
+#: modules/scanner.py:221
+msgid ""
+"\n"
+"=== SCAN WITH PYTHONWIFI ===\n"
+msgstr ""
+"\n"
+"=== SCANSIONA CON PYTHONWIFI ===\n"
+
+#: modules/scanner.py:243
+#, python-brace-format
+msgid "   No networks found on {}\n"
+msgstr "   Nessuna rete trovata su {}\n"
+
+#: modules/scanner.py:246
+#, python-brace-format
+msgid "   Error on {interface}: {error}\n"
+msgstr "   Error su {interface}: {error}\n"
+
+#: modules/scanner.py:257 modules/scanner.py:355 modules/scanner.py:478
+#: modules/scanner.py:515
+msgid "Hidden"
+msgstr "Nascosta"
+
+#: modules/scanner.py:277
+#, python-brace-format
+msgid ""
+"{index:2d}. {essid:20} | Quality: {quality:3}% ({signal_quality}) | Signal: "
+"{signal:4} dBm | Channel: {channel:2} | Encrypted: {encrypted}\n"
+msgstr ""
+"{index:2d}. {essid:20} | Qualità: {quality:3}% ({signal_quality}) | Segnale: "
+"{signal:4} dBm | Canale: {channel:2} | Criptato: {encrypted}\n"
+
+#: modules/scanner.py:333
+msgid "iwlist: No networks found or interface busy\n"
+msgstr "iwlist: Nessuna rete trovata o interfaccia occupata\n"
+
+#: modules/scanner.py:402
+msgid "iwlist: No networks found\n"
+msgstr "iwlist: Nessuna rete trovata\n"
+
+#: modules/scanner.py:408
+msgid ""
+"\n"
+"=== FALLBACK SCAN with iwlist ===\n"
+msgstr ""
+"\n"
+"=== SCANSIONE DI RISERVA con iwlist ===\n"
+
+#: modules/scanner.py:461
+msgid "   No results with iwlist\n"
+msgstr "   Nessun risultato con iwlist\n"
+
+#: modules/scanner.py:465
+#, python-brace-format
+msgid "   iwlist error: {}\n"
+msgstr "   Errore iwlist :  {}\n"
+
+#: modules/scanner.py:475
+msgid "pythonwifi: No networks found\n"
+msgstr "pythonwifi: Nessuna rete trovata\n"
+
+#: modules/scanner.py:483
+#, python-brace-format
+msgid "{index}. {essid:20} | Quality: {quality:3}% | Signal: {signal:4} dBm\n"
+msgstr ""
+"{index}. {essid:20} | Qualità: {quality:3}% | Segnale: {signal:4} dBm\n"
+
+#: modules/scanner.py:499
+#, python-brace-format
+msgid ""
+"{essid:20} | Quality: {quality:3}% | Signal: {signal:4} dBm | {bssid}...\n"
+msgstr ""
+"{essid:20} | Qualità: {quality:3}% | Segnale: {signal:4} dBm | {bssid}...\n"
+
+#: modules/scanner.py:510
+#, python-brace-format
+msgid "{essid:20} | Quality: {quality:3}% | Signal: {signal:4} dBm | {bssid}\n"
+msgstr ""
+"{essid:20} | Qualità: {quality:3}% | Segnale: {signal:4} dBm | {bssid}\n"
+
+#: modules/scanner.py:519
+#, python-brace-format
+msgid ""
+"{index:2d}. {essid:20} | Quality: {quality:3}% | Signal: {signal:4} dBm\n"
+msgstr ""
+"{index:2d}. {essid:20} | Qualità: {quality:3}% | Seignale: {signal:4} dBm\n"
+
+#: modules/scanner.py:527
+msgid ""
+"\n"
+"DETAILED DIAGNOSTICS"
+msgstr ""
+"\n"
+"DIAGNOSTICA DETTAGLIATA"
+
+#: modules/scanner.py:532
+msgid ""
+"\n"
+"WIFI INTERFACES:\n"
+msgstr ""
+"\n"
+"INTERFACCE WIFI:\n"
+
+#: modules/scanner.py:535
+#, python-brace-format
+msgid "   Found: {}\n"
+msgstr "    Trovato: {}\n"
+
+#: modules/scanner.py:537
+msgid "   No WiFi interfaces found\n"
+msgstr "   Nessuna interfaccia WiFi trovata\n"
+
+#: modules/scanner.py:540
+msgid ""
+"\n"
+"INTERFACE STATUS:\n"
+msgstr ""
+"\n"
+"STATO INTERFACCIA:\n"
+
+#: modules/scanner.py:542
+msgid "ACTIVE"
+msgstr "ATTIVO"
+
+#: modules/scanner.py:542
+msgid "INACTIVE"
+msgstr "INATTIVO"
+
+#: modules/scanner.py:544
+#, python-brace-format
+msgid "   {icon} {interface}: {status}\n"
+msgstr ""
+
+#: modules/scanner.py:547
+msgid ""
+"\n"
+"ACTIVE CONNECTIONS:\n"
+msgstr ""
+"\n"
+"CONNESSIONI ATTIVE:\n"
+
+#: modules/scanner.py:553
+#, python-brace-format
+msgid "   {interface}: Connected to {essid} ({quality})\n"
+msgstr "   {interface}: Connesso a {essid} ({quality})\n"
+
+#: modules/scanner.py:555
+#, python-brace-format
+msgid "   {interface}: Not connected\n"
+msgstr "   {interface}: Non connesso\n"
+
+#: modules/scanner.py:558
+msgid ""
+"\n"
+"POSSIBLE SOLUTIONS:\n"
+msgstr ""
+"\n"
+"POSSIBILI SOLUZIONI:\n"
+
+#: modules/scanner.py:559
+msgid "   1. Disconnect from current WiFi network\n"
+msgstr "   1. Disconnettersi dalla rete WiFi corrente\n"
+
+#: modules/scanner.py:560
+msgid "   2. Restart WiFi adapter\n"
+msgstr "   2. Riavviare l'adattatore WiFi\n"
+
+#: modules/scanner.py:561
+msgid "   3. Check if WiFi driver is installed\n"
+msgstr "   3. Verificare se il driver WiFi è installato\n"
+
+#: modules/scanner.py:562
+msgid "   4. Try with different USB WiFi adapter\n"
+msgstr "   4. Prova con un adattatore WiFi USB diverso\n"
+
+#: modules/scanner.py:563
+msgid "   5. Check root permissions\n"
+msgstr "   5. Controllare i permessi di root\n"
+
+#: modules/scanner.py:566
+#, python-brace-format
+msgid "Diagnostic error: {}\n"
+msgstr "Errore diagnostico: {}\n"
+
+#: modules/scanner.py:579
+msgid "Detailed view enabled - rescan to see details"
+msgstr ""
+"Visualizzazione dettagliata abilitata: esegui una nuova scansione per vedere "
+"i dettagli"
+
+#: modules/scanner.py:581
+msgid "Basic view enabled - rescan to see basic info"
+msgstr ""
+"Visualizzazione di base abilitata: esegui una nuova scansione per "
+"visualizzare le informazioni di base"
+
+#: modules/speedtest.py:44
+msgid "No internet connection"
+msgstr "Nessuna connessione internet"
+
+#: modules/speedtest.py:46
+msgid "Connection timeout"
+msgstr "Timeout di connessione"
+
+#: modules/speedtest.py:84
+#, python-brace-format
+msgid "Error: {error}"
+msgstr "Errore: {error}"
+
+#: modules/speedtest.py:110
+#, python-brace-format
+msgid "{speed:.2f} Mbps"
+msgstr ""
+
+#: modules/speedtest.py:112
+msgid "Upload test not available"
+msgstr "Test Upload non disponibile"
+
+#: modules/speedtest.py:115
+#, python-brace-format
+msgid "Upload test failed: {error}"
+msgstr "Test di caricamento fallito: {error}"
+
+#: modules/speedtest.py:140
+msgid "Ping failed"
+msgstr "Ping   fallito"
+
+#: modules/speedtest.py:143 modules/tools.py:306 modules/tools.py:759
+msgid "Timeout"
+msgstr ""
+
+#: modules/speedtest.py:151
+msgid "Google DNS"
+msgstr ""
+
+#: modules/speedtest.py:152 modules/speedtest_manager.py:213
+msgid "Cloudflare"
+msgstr ""
+
+#: modules/speedtest.py:153 modules/speedtest_manager.py:214
+msgid "OpenDNS"
+msgstr ""
+
+#: modules/speedtest.py:159
+#, python-brace-format
+msgid "{name} ({host}): {ping}"
+msgstr ""
+
+#: modules/speedtest.py:214
+#, python-brace-format
+msgid "{name}: {speed:.2f} Mbps"
+msgstr ""
+
+#: modules/speedtest.py:216
+#, python-brace-format
+msgid "{name}: Failed"
+msgstr "{name}: Fallito"
+
+#: modules/speedtest.py:219
+#, python-brace-format
+msgid "{name}: Timeout"
+msgstr ""
+
+#: modules/speedtest.py:221
+#, python-brace-format
+msgid "{name}: Error {error}"
+msgstr "{name}: Errore {error}"
+
+#: modules/speedtest.py:230
+#, python-brace-format
+msgid "Upload test: {result}"
+msgstr "Test Upload: {result}"
+
+#: modules/speedtest.py:256
+msgid "Stable"
+msgstr "Stabile"
+
+#: modules/speedtest.py:256
+msgid "Unstable"
+msgstr "Instabile"
+
+#: modules/speedtest.py:257
+#, python-brace-format
+msgid "Packets: {sent}, Lost: {lost} ({percentage:.1f}%) - {stability}"
+msgstr "Pacchetti: {sent}, Persi: {lost} ({percentage:.1f}%) - {stability}"
+
+#: modules/speedtest.py:260
+msgid "No packets sent"
+msgstr "Nessun pacchetto inviato"
+
+#: modules/speedtest.py:263
+#, python-brace-format
+msgid "Stability test error: {error}"
+msgstr "Errore nel test di stabilità: {error}"
+
+#: modules/speedtest_manager.py:69
+msgid "Select a speed test type"
+msgstr "Seleziona un tipo di test di velocità"
+
+#: modules/speedtest_manager.py:94
+msgid "WiFi Speed Test Manager"
+msgstr "Gestore WiFi Speed Test Manager"
+
+#: modules/speedtest_manager.py:136 modules/speedtest_manager.py:574
+msgid "Test cancelled"
+msgstr "Test cancellato"
+
+#: modules/speedtest_manager.py:147 modules/speedtest_manager.py:159
+#: modules/speedtest_manager.py:172
+msgid "wait..."
+msgstr "attendi prego..."
+
+#: modules/speedtest_manager.py:148
+msgid "Running quick speed test..."
+msgstr "Eseguo un test rapido della velocità..."
+
+#: modules/speedtest_manager.py:160
+msgid "Running full speed test..."
+msgstr "Eseguo il test a piena velocità..."
+
+#: modules/speedtest_manager.py:173
+msgid "Running detailed speed test..."
+msgstr "Eseguo un test di velocità dettagliato..."
+
+#: modules/speedtest_manager.py:189
+#, python-brace-format
+msgid "Hostname: {hostname}"
+msgstr "Nome Host: {hostname}"
+
+#: modules/speedtest_manager.py:195
+#, python-brace-format
+msgid "Public IP: {ip}"
+msgstr "IP pubblico: {ip}"
+
+#: modules/speedtest_manager.py:196
+#, python-brace-format
+msgid "Location: {city}, {country}"
+msgstr "Posizione: {city}, {country}"
+
+#: modules/speedtest_manager.py:200
+#, python-brace-format
+msgid "ISP: {isp}"
+msgstr "Fornitore di servizi Internet: {isp}"
+
+#: modules/speedtest_manager.py:202
+msgid "Public IP: Unable to determine"
+msgstr "IP pubblico: impossibile determinarlo"
+
+#: modules/speedtest_manager.py:206
+#, python-brace-format
+msgid "Client info error: {error}"
+msgstr "Errore nelle informazioni del cliente: {error}"
+
+#: modules/speedtest_manager.py:212
+msgid "Primary DNS"
+msgstr "DNS primario"
+
+#: modules/speedtest_manager.py:212
+msgid "Google"
+msgstr ""
+
+#: modules/speedtest_manager.py:213
+msgid "Secondary DNS"
+msgstr "DNS secondario"
+
+#: modules/speedtest_manager.py:214
+msgid "Tertiary DNS"
+msgstr "DNS terziario"
+
+#: modules/speedtest_manager.py:220
+#, python-brace-format
+msgid "{name} ({sponsor}): {ping}"
+msgstr ""
+
+#: modules/speedtest_manager.py:226
+#, python-brace-format
+msgid "Server info error: {error}"
+msgstr "Errore informazioni server: {error}"
+
+#: modules/speedtest_manager.py:236
+#, python-brace-format
+msgid "Network Interface: {interface}"
+msgstr "Interfaccia di rete: {interface}"
+
+#: modules/speedtest_manager.py:244
+#, python-brace-format
+msgid "Gateway: {gateway}"
+msgstr "Porta d'accesso: {gateway}"
+
+#: modules/speedtest_manager.py:249
+msgid "Network information unavailable"
+msgstr "Informazioni Rete non disponibili"
+
+#: modules/speedtest_manager.py:251
+#, python-brace-format
+msgid "Network info error: {error}"
+msgstr "Errore informazioni di rete: {error}"
+
+#: modules/speedtest_manager.py:258
+msgid "Testing connectivity..."
+msgstr "Test di connettività..."
+
+#: modules/speedtest_manager.py:261 modules/speedtest_manager.py:368
+msgid "Testing download speed..."
+msgstr "Test della velocità di download..."
+
+#: modules/speedtest_manager.py:264 modules/speedtest_manager.py:318
+msgid "Testing upload speed..."
+msgstr "Test della velocità di caricamento..."
+
+#: modules/speedtest_manager.py:267
+msgid "Quick test completed"
+msgstr "Test rapido completato"
+
+#: modules/speedtest_manager.py:270
+msgid ""
+"=== QUICK SPEED TEST RESULTS ===\n"
+"\n"
+msgstr ""
+"=== RISULTATI DEL TEST DI VELOCITÀ RAPIDO ===\n"
+"\n"
+
+#: modules/speedtest_manager.py:271
+#, python-brace-format
+msgid "Ping/Latency: {ping}\n"
+msgstr "Ping/Latenza: {ping}\n"
+
+#: modules/speedtest_manager.py:272
+#, python-brace-format
+msgid "Download Speed: {download}\n"
+msgstr "Velocità di download: {download}\n"
+
+#: modules/speedtest_manager.py:273
+#, python-brace-format
+msgid "Upload Speed: {upload}\n"
+msgstr "Velocità Upload: {upload}\n"
+
+#: modules/speedtest_manager.py:279
+#, python-brace-format
+msgid "Quick test error: {error}"
+msgstr "Errore del test rapido: {error}"
+
+#: modules/speedtest_manager.py:285
+msgid ""
+"=== COMPREHENSIVE SPEED TEST ===\n"
+"\n"
+msgstr ""
+"=== TEST DI VELOCITÀ COMPLETO ===\n"
+"\n"
+
+#: modules/speedtest_manager.py:290
+msgid "Gathering client information..."
+msgstr "Raccolta delle informazioni sui clienti..."
+
+#: modules/speedtest_manager.py:292
+#, python-brace-format
+msgid ""
+"=== CLIENT INFORMATION ===\n"
+"{info}\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI CLIENTE ===\n"
+"{info}\n"
+"\n"
+
+#: modules/speedtest_manager.py:297
+msgid "Testing latency to multiple hosts..."
+msgstr "Test di latenza su più host..."
+
+#: modules/speedtest_manager.py:299
+#, python-brace-format
+msgid ""
+"=== LATENCY TEST ===\n"
+"{ping}\n"
+"\n"
+msgstr ""
+"=== TEST DI LATENZA ===\n"
+"{ping}\n"
+"\n"
+
+#: modules/speedtest_manager.py:304 modules/speedtest_manager.py:366
+msgid "Finding best server..."
+msgstr "Trovare il miglior server..."
+
+#: modules/speedtest_manager.py:306
+#, python-brace-format
+msgid ""
+"=== SERVER INFORMATION ===\n"
+"{server}\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI SUL SERVER ===\n"
+"{server}\n"
+"\n"
+
+#: modules/speedtest_manager.py:311
+msgid "Testing download speed (multiple servers)..."
+msgstr "Test della velocità di download (server multipli)..."
+
+#: modules/speedtest_manager.py:313
+#, python-brace-format
+msgid ""
+"=== DOWNLOAD SPEED TEST ===\n"
+"{download}\n"
+"\n"
+msgstr ""
+"=== SCARICA IL TEST DI VELOCITÀ ===\n"
+"{download}\n"
+"\n"
+
+#: modules/speedtest_manager.py:320
+#, python-brace-format
+msgid ""
+"=== UPLOAD SPEED TEST ===\n"
+"{upload}\n"
+"\n"
+msgstr ""
+"=== TEST DI VELOCITÀ DI CARICAMENTO ===\n"
+"{upload}\n"
+"\n"
+
+#: modules/speedtest_manager.py:325
+msgid "Testing connection stability..."
+msgstr "Test della stabilità della connessione..."
+
+#: modules/speedtest_manager.py:327
+#, python-brace-format
+msgid ""
+"=== CONNECTION STABILITY ===\n"
+"{stability}\n"
+"\n"
+msgstr ""
+"=== STABILITÀ DELLA CONNESSIONE ===\n"
+"{stability}\n"
+"\n"
+
+#: modules/speedtest_manager.py:332
+msgid "Gathering network details..."
+msgstr "Raccolta dei dettagli di rete in corso..."
+
+#: modules/speedtest_manager.py:334
+#, python-brace-format
+msgid ""
+"=== NETWORK INFORMATION ===\n"
+"{network}\n"
+"\n"
+msgstr ""
+"=== INFORMAZIONI DI RETE ===\n"
+"{network}\n"
+"\n"
+
+#: modules/speedtest_manager.py:339
+msgid "Final connectivity check..."
+msgstr "Controllo finale della connettività..."
+
+#: modules/speedtest_manager.py:341
+#, python-brace-format
+msgid ""
+"=== FINAL CHECK ===\n"
+"Connectivity: {conn}\n"
+msgstr ""
+"=== CONTROLLO FINALE ===\n"
+"Connettività: {conn}\n"
+
+#: modules/speedtest_manager.py:344
+msgid "Full test completed"
+msgstr "Test Completo completato"
+
+#: modules/speedtest_manager.py:348
+#, python-brace-format
+msgid "Full test error: {error}"
+msgstr "Errore del test completo: {error}"
+
+#: modules/speedtest_manager.py:356
+msgid "SpeedtestSimple not available"
+msgstr "SpeedtestSimple non disponibile"
+
+#: modules/speedtest_manager.py:361
+msgid "Checking internet connection..."
+msgstr "Controllo della connessione Internet..."
+
+#: modules/speedtest_manager.py:362
+msgid "Getting client information..."
+msgstr "Ottenimento delle informazioni sul cliente..."
+
+#: modules/speedtest_manager.py:363
+msgid "Client info completed"
+msgstr "Informazioni sul cliente completate"
+
+#: modules/speedtest_manager.py:364
+msgid "Testing latency..."
+msgstr "Test di latenza..."
+
+#: modules/speedtest_manager.py:365
+msgid "Latency test completed"
+msgstr "Test Latenza completato"
+
+#: modules/speedtest_manager.py:367
+msgid "Server found"
+msgstr "Server trovato"
+
+#: modules/speedtest_manager.py:369
+msgid "Download test completed"
+msgstr "Download test completato"
+
+#: modules/speedtest_manager.py:370
+msgid "Estimating upload speed..."
+msgstr "Stima della velocità di caricamento..."
+
+#: modules/speedtest_manager.py:371
+msgid "Upload estimation completed"
+msgstr "Caricamento stima completato"
+
+#: modules/speedtest_manager.py:372 modules/speedtest_manager.py:544
+msgid "Test failed"
+msgstr "Test fallito"
+
+#: modules/speedtest_manager.py:379
+msgid "Initializing detailed speed test..."
+msgstr "Inizializzazione del test di velocità dettagliato..."
+
+#: modules/speedtest_manager.py:385
+msgid "Detailed test completed"
+msgstr "Test Dettaglio completata"
+
+#: modules/speedtest_manager.py:389
+msgid "Detailed speed test failed - Check internet connection"
+msgstr ""
+"Test di velocità dettagliato fallito - Controlla la connessione Internet"
+
+#: modules/speedtest_manager.py:392
+#, python-brace-format
+msgid "Detailed test error: {error}"
+msgstr "Errore di test dettagliato: {error}"
+
+#: modules/speedtest_manager.py:396
+msgid ""
+"\n"
+"=== CONNECTION QUALITY ===\n"
+msgstr ""
+"\n"
+"=== QUALITÀ DELLA CONNESSIONE ===\n"
+
+#: modules/speedtest_manager.py:413
+#, python-brace-format
+msgid "📈 Excellent download speed ({:.1f} Mbps)\n"
+msgstr "📈 Ottima velocità di download ({:.1f} Mbps)\n"
+
+#: modules/speedtest_manager.py:415
+#, python-brace-format
+msgid "📊 Good download speed ({:.1f} Mbps)\n"
+msgstr "📊 Buona velocità di download ({:.1f} Mbps)\n"
+
+#: modules/speedtest_manager.py:417
+#, python-brace-format
+msgid "📉 Average download speed ({:.1f} Mbps)\n"
+msgstr "📉 Velocità media di download ({:.1f} Mbps)\n"
+
+#: modules/speedtest_manager.py:419
+#, python-brace-format
+msgid "📉 Poor download speed ({:.1f} Mbps)\n"
+msgstr "📉 Scarsa velocità di download ({:.1f} Mbps)\n"
+
+#: modules/speedtest_manager.py:421
+msgid "❓ Download speed unavailable\n"
+msgstr "❓ Velocità di download non disponibile\n"
+
+#: modules/speedtest_manager.py:437
+#, python-brace-format
+msgid "⚡ Excellent latency ({:.1f} ms)\n"
+msgstr "⚡ Ottima latenza ({:.1f} ms)\n"
+
+#: modules/speedtest_manager.py:439
+#, python-brace-format
+msgid "✅ Good latency ({:.1f} ms)\n"
+msgstr "✅ Buona latenza ({:.1f} ms)\n"
+
+#: modules/speedtest_manager.py:441
+#, python-brace-format
+msgid "⚠️ Average latency ({:.1f} ms)\n"
+msgstr "⚠️ Latenza media ({:.1f} ms)\n"
+
+#: modules/speedtest_manager.py:443
+#, python-brace-format
+msgid "🐢 Poor latency ({:.1f} ms)\n"
+msgstr "🐢 Bassa latenza ({:.1f} ms)\n"
+
+#: modules/speedtest_manager.py:445
+#, python-brace-format
+msgid "❌ Very poor latency ({:.1f} ms)\n"
+msgstr "❌ Latenza molto bassa ({:.1f} ms)\n"
+
+#: modules/speedtest_manager.py:447
+msgid "❓ Latency unavailable\n"
+msgstr "❓ Latenza non disponibile\n"
+
+#: modules/speedtest_manager.py:450
+msgid ""
+"\n"
+"--- OVERALL ASSESSMENT ---\n"
+msgstr ""
+"\n"
+"--- VALUTAZIONE COMPLESSIVA ---\n"
+"\n"
+
+#: modules/speedtest_manager.py:460
+msgid "🎯 EXCELLENT connection\n"
+msgstr "🎯 Connessione ECCELLENTE\n"
+
+#: modules/speedtest_manager.py:462
+msgid "👍 GOOD connection\n"
+msgstr "👍 BUONA connessione\n"
+
+#: modules/speedtest_manager.py:464
+msgid "👌 FAIR connection\n"
+msgstr "👌 Connessione GIUSTA\n"
+
+#: modules/speedtest_manager.py:466
+msgid "👎 POOR connection\n"
+msgstr "👎 Connessione SCARSA\n"
+
+#: modules/speedtest_manager.py:468
+msgid "🚫 VERY POOR connection\n"
+msgstr "🚫 Connessione MOLTO SCARSA\n"
+
+#: modules/speedtest_manager.py:473
+msgid "📶 Connection appears good (based on download)\n"
+msgstr "📶 La connessione sembra buona (in base al download)\n"
+
+#: modules/speedtest_manager.py:475
+msgid "📶 Connection may be limited (based on download)\n"
+msgstr "📶 La connessione potrebbe essere limitata (in base al download)\n"
+
+#: modules/speedtest_manager.py:480
+msgid "📶 Connection appears responsive (based on ping)\n"
+msgstr "📶 La connessione sembra reattiva (in base al ping)\n"
+
+#: modules/speedtest_manager.py:482
+msgid "📶 Connection may be slow (based on ping)\n"
+msgstr "📶 La connessione potrebbe essere lenta (in base al ping)\n"
+
+#: modules/speedtest_manager.py:484
+msgid "❓ Cannot assess connection quality\n"
+msgstr "❓ Impossibile valutare la qualità della connessione\n"
+
+#: modules/speedtest_manager.py:489
+msgid "❓ Quality assessment unavailable\n"
+msgstr "❓ Valutazione della qualità non disponibile\n"
+
+#: modules/speedtest_manager.py:500
+msgid ""
+"=== SPEED TEST RESULTS ===\n"
+"\n"
+msgstr ""
+"=== RISULTATI DEL TEST DI VELOCITÀ ===\n"
+"\n"
+
+#: modules/speedtest_manager.py:501
+#, python-format
+msgid "Download Speed: %s\n"
+msgstr "Velocità di download: %s\n"
+
+#: modules/speedtest_manager.py:501 modules/speedtest_manager.py:502
+#: modules/speedtest_manager.py:503
+msgid "Failed"
+msgstr "Fallito"
+
+#: modules/speedtest_manager.py:502
+#, python-format
+msgid "Upload Speed: %s\n"
+msgstr "Velocità Upload: %s\n"
+
+#: modules/speedtest_manager.py:503
+#, python-format
+msgid "Latency: %s\n"
+msgstr "Latenza: %s\n"
+
+#: modules/speedtest_manager.py:506
+msgid ""
+"\n"
+"=== QUALITY ASSESSMENT ===\n"
+msgstr ""
+"\n"
+"=== VALUTAZIONE DELLA QUALITÀ ===\n"
+
+#: modules/speedtest_manager.py:511
+msgid "Excellent download speed\n"
+msgstr "Ottima velocità di download\n"
+
+#: modules/speedtest_manager.py:513
+msgid "Good download speed\n"
+msgstr "Buona velocità di download\n"
+
+#: modules/speedtest_manager.py:515
+msgid "Poor download speed\n"
+msgstr "Scarsa velocità di download\n"
+
+#: modules/speedtest_manager.py:517 modules/speedtest_manager.py:519
+msgid "Unable to assess download quality\n"
+msgstr "Impossibile valutare la qualità del download\n"
+
+#: modules/speedtest_manager.py:527
+msgid "Test completed - See results below"
+msgstr "Test completato - Vedi i risultati sotto"
+
+#: modules/speedtest_manager.py:534
+msgid "Test completed!"
+msgstr "Test completato!"
+
+#: modules/speedtest_manager.py:565
+msgid "Cancelling test..."
+msgstr "Annullamento del Test..."
+
+#: modules/speedtest_simple.py:111
+#, python-brace-format
+msgid "Ping {host}: {time} ms"
+msgstr ""
+
+#: modules/speedtest_simple.py:118
+#, python-brace-format
+msgid "Ping {host} (fallback): {time} ms"
+msgstr ""
+
+#: modules/speedtest_simple.py:121
+#, python-brace-format
+msgid "Ping failed for {host} (returncode: {code})"
+msgstr "Ping non riuscito per {host} (codice di ritorno: {code})"
+
+#: modules/speedtest_simple.py:122
+#, python-brace-format
+msgid "Output: {output}..."
+msgstr ""
+
+#: modules/speedtest_simple.py:126
+#, python-brace-format
+msgid "Ping timeout for {host}"
+msgstr "Timeout del ping per {host}"
+
+#: modules/speedtest_simple.py:129
+#, python-brace-format
+msgid "Ping error for {host}: {error}"
+msgstr "Errore ping per {host}: {error}"
+
+#: modules/speedtest_simple.py:149
+#, python-brace-format
+msgid "{}: {:.1f} ms"
+msgstr ""
+
+#: modules/speedtest_simple.py:153
+#, python-brace-format
+msgid "{}: Failed"
+msgstr "{}: Fallito"
+
+#: modules/speedtest_simple.py:159
+#, python-brace-format
+msgid ""
+"Ping test completed: {avg:.1f} ms average ({success}/{total} successful)"
+msgstr "Test ping completato: media {avg:.1f} ms ({success}/{total} riuscito)"
+
+#: modules/speedtest_simple.py:163 modules/speedtest_simple.py:165
+msgid "All ping tests failed"
+msgstr "Tutti i test ping sono falliti"
+
+#: modules/speedtest_simple.py:169 modules/speedtest_simple.py:171
+#, python-brace-format
+msgid "Ping test error: {error}"
+msgstr "Errore del test ping: {error}"
+
+#: modules/speedtest_simple.py:332
+msgid "No internet connection detected"
+msgstr "Nessuna connessione Internet rilevata"
+
+#: modules/speedtest_simple.py:383
+#, python-brace-format
+msgid "Speedtest failed: {}"
+msgstr "Speedtest fallito: {}"
+
+#: modules/speedtest_simple.py:396
+msgid "Speedtest failed - No internet connection or all tests failed"
+msgstr ""
+"Test di velocità dettagliato fallito - Controlla la connessione Internet"
+
+#: modules/speedtest_simple.py:403
+#, python-brace-format
+msgid ""
+"📊 ENIGMA2 DETAILED SPEEDTEST\n"
+"============================\n"
+"🕐 Timestamp: {timestamp}\n"
+"\n"
+msgstr ""
+"📊 SPEEDTEST DETTAGLIATO DI ENIGMA2\n"
+"=============================\n"
+"🕐 Timestamp: {timestamp}\n"
+"\n"
+
+#: modules/speedtest_simple.py:410
+msgid "👤 CLIENT INFORMATION:\n"
+msgstr "👤 INFORMAZIONI CLIENTE:\n"
+
+#: modules/speedtest_simple.py:411
+#, python-brace-format
+msgid "IP: {ip}\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:413
+#, python-brace-format
+msgid "Location: {city}, {country}\n"
+msgstr "Posizione: {city}, {country}\n"
+
+#: modules/speedtest_simple.py:418
+#, python-brace-format
+msgid "ISP: {isp}\n"
+msgstr "Fornitore di servizi Internet: {isp}\n"
+
+#: modules/speedtest_simple.py:423
+msgid "🏢 SERVER INFORMATION:\n"
+msgstr "🏢 INFORMAZIONI SUL SERVER:\n"
+
+#: modules/speedtest_simple.py:424
+#, python-brace-format
+msgid "Name: {name}\n"
+msgstr "Nome : {name}\n"
+
+#: modules/speedtest_simple.py:425
+#, python-brace-format
+msgid "Sponsor: {sponsor}\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:426
+#, python-brace-format
+msgid ""
+"Host: {host}\n"
+"\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:429
+msgid "📈 TEST RESULTS:\n"
+msgstr "📈 RISULTATI DEL TEST:\n"
+
+#: modules/speedtest_simple.py:431
+#, python-brace-format
+msgid "Ping: {:.1f} ms\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:433
+msgid "Ping: Failed\n"
+msgstr "Ping: Fallito\n"
+
+#: modules/speedtest_simple.py:436
+#, python-brace-format
+msgid "Download: {:.2f} Mbps\n"
+msgstr ""
+"Download: {:.2f} Mbps\n"
+"\n"
+
+#: modules/speedtest_simple.py:438
+msgid "Download: Failed\n"
+msgstr "Download: Fallito\n"
+
+#: modules/speedtest_simple.py:441
+#, python-brace-format
+msgid "Upload: {:.2f} Mbps (estimated)\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:443
+msgid "Upload: Not available\n"
+msgstr "Upload: Non disponibile\n"
+
+#: modules/speedtest_simple.py:447
+msgid ""
+"\n"
+"📡 PING DETAILS:\n"
+msgstr ""
+"\n"
+"📡 DETTAGLI PING:\n"
+
+#: modules/speedtest_simple.py:452
+msgid ""
+"\n"
+"⬇️ DOWNLOAD DETAILS:\n"
+msgstr ""
+"\n"
+"⬇️ DETTAGLI PER IL DOWNLOAD:\n"
+
+#: modules/speedtest_simple.py:454
+#, python-brace-format
+msgid "{server}: {speed:.2f} Mbps ({data:.1f} MB in {time:.1f}s)\n"
+msgstr ""
+
+#: modules/speedtest_simple.py:462
+msgid ""
+"\n"
+"📊 QUALITY ASSESSMENT:\n"
+msgstr ""
+"\n"
+"📊 VALUTAZIONE DELLA QUALITÀ:\n"
+"\n"
+
+#: modules/speedtest_simple.py:465
+msgid "✅ Excellent latency\n"
+msgstr "✅ Ottima latenza\n"
+
+#: modules/speedtest_simple.py:467
+msgid "⚠️ Good latency\n"
+msgstr "⚠️ Buona latenza\n"
+
+#: modules/speedtest_simple.py:469
+msgid "⚠️ Average latency\n"
+msgstr "⚠️ Latenza media\n"
+
+#: modules/speedtest_simple.py:471
+msgid "❌ Poor latency\n"
+msgstr "❌ Bassa latenza\n"
+
+#: modules/speedtest_simple.py:473
+msgid "❌ Latency test failed\n"
+msgstr "❌ Test Latenza fallito\n"
+
+#: modules/speedtest_simple.py:477
+msgid "✅ Excellent download speed\n"
+msgstr "✅ Ottima velocità di download\n"
+
+#: modules/speedtest_simple.py:479
+msgid "⚠️ Good download speed\n"
+msgstr "⚠️ Buona velocità di download\n"
+
+#: modules/speedtest_simple.py:481
+msgid "⚠️ Average download speed\n"
+msgstr "⚠️ Velocità media di download\n"
+
+#: modules/speedtest_simple.py:483
+msgid "❌ Poor download speed\n"
+msgstr "❌ Scarsa velocità di download\n"
+
+#: modules/speedtest_simple.py:485
+msgid "❌ Download test failed\n"
+msgstr "❌ Download test fallito\n"
+
+#: modules/tools.py:202
+#, python-brace-format
+msgid "Interface {} not available"
+msgstr "Interfaccia {} non disponibile"
+
+#: modules/tools.py:225
+#, python-brace-format
+msgid "{} GHz"
+msgstr ""
+
+#: modules/tools.py:233
+#, python-brace-format
+msgid "{} Mb/s"
+msgstr ""
+
+#: modules/tools.py:260
+#, python-brace-format
+msgid "{:.1f}%"
+msgstr ""
+
+#: modules/tools.py:262
+msgid "0%"
+msgstr ""
+
+#: modules/tools.py:265 modules/tools.py:276
+#, python-brace-format
+msgid "{} dBm"
+msgstr ""
+
+#: modules/tools.py:310
+msgid "ethtool not found"
+msgstr "ethtool non trovato"
+
+#: modules/tools.py:314
+msgid "Error"
+msgstr "Errore"
+
+#: modules/tools.py:569
+msgid "No data"
+msgstr ""
+
+#: modules/tools.py:580
+msgid "Excellent"
+msgstr "Ottimo"
+
+#: modules/tools.py:581
+msgid "Good"
+msgstr "Buono"
+
+#: modules/tools.py:582
+msgid "Fair"
+msgstr "Giusto"
+
+#: modules/tools.py:583
+msgid "Poor"
+msgstr "Debole"
+
+#: modules/tools.py:584 modules/tools.py:591
+msgid "Very Poor"
+msgstr "Molto Debole"
+
+#: modules/tools.py:589 modules/tools.py:591
+#, python-brace-format
+msgid "{} ({:.0f}%)"
+msgstr ""
+
+#: modules/tools.py:666
+msgid "Ping not available"
+msgstr "Ping non disponibile"
+
+#: modules/tools.py:668
+msgid "Host not found"
+msgstr "Host non trovato"
+
+#: modules/tools.py:670
+msgid "Network unreachable"
+msgstr "Rete irraggiungibile"
+
+#: modules/tools.py:719 modules/tools.py:748
+#, python-brace-format
+msgid "{:.1f} ms"
+msgstr ""
+
+#: modules/tools.py:754
+msgid "Connected but no timing data"
+msgstr "Connesso ma nessun dato di temporizzazione"
+
+#: modules/tools.py:756
+msgid "No ping data"
+msgstr "Nessun dato ping"
+
+#, python-brace-format
+#~ msgid "Protocol: {}"
+#~ msgstr "Protocollo: {}"
+
+#~ msgid "Ping data not found"
+#~ msgstr "Dati ping non trovati"
+
+#~ msgid "Excellent latency\n"
+#~ msgstr "Ottima latenza\n"
+
+#~ msgid "Average latency\n"
+#~ msgstr "Latenza media\n"
+
+#, python-format
+#~ msgid ""
+#~ "Connection Details:\n"
+#~ "\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Dettagli Connessione:\n"
+#~ "\n"
+#~ "%s"
+
+#, python-format
+#~ msgid "Error getting connection details: %s"
+#~ msgstr "Errore durante il recupero dei dettagli di connessione: %s"
+
+#~ msgid ""
+#~ "Advanced WiFi Configuration:\n"
+#~ "\n"
+#~ "RTS Threshold: Controls RTS/CTS handshake (2347=disabled)\n"
+#~ "Fragmentation: Max frame size before fragmentation\n"
+#~ "Beacon Interval: Time between beacon signals (ms)\n"
+#~ "DTIM Period: Delivery Traffic Indication Message interval\n"
+#~ "\n"
+#~ "Warning: Incorrect settings may degrade performance!"
+#~ msgstr ""
+#~ "Configurazione WiFi avanzata:\n"
+#~ "\n"
+#~ "Soglia RTS: controlla l'handshake RTS/CTS (2347=disabilitato)\n"
+#~ "Frammentazione: dimensione massima del frame prima della frammentazione\n"
+#~ "Intervallo beacon: tempo tra i segnali beacon (ms)\n"
+#~ "Periodo DTIM: intervallo di messaggio Delivery Traffic Indication\n"
+#~ "\n"
+#~ "Attenzione: impostazioni errate potrebbero compromettere le prestazioni!"
+
+#~ msgid "Configuration saved"
+#~ msgstr "Impostazioni salvate"
+
+#, python-brace-format
+#~ msgid "Connecting to {}..."
+#~ msgstr "Connessione a {}..."
+
+#, python-brace-format
+#~ msgid "Connected to {}"
+#~ msgstr "Connesso a: {}"
+
+#, python-brace-format
+#~ msgid "Successfully connected to {}"
+#~ msgstr "Connessione riuscita a {}"
+
+#, python-brace-format
+#~ msgid "Connection to {} failed"
+#~ msgstr "Connessione  a {} fallita"
+
+#, python-brace-format
+#~ msgid "Failed to connect to {}"
+#~ msgstr "Impossibile connettersi a {}"
+
+#, python-format
+#~ msgid "Error opening configuration: %s"
+#~ msgstr "Errore durante l'apertura della configurazione: %s"
+
+#~ msgid "Disconnected successfully!"
+#~ msgstr "Disconnesso con successo!"
+
+#, python-format
+#~ msgid "Connected successfully to %s"
+#~ msgstr "Connessione riuscita a %s"
+
+#, python-format
+#~ msgid "Disconnected from %s"
+#~ msgstr "Disconnesso da %s"
+
+#~ msgid "Press BLUE button for menu"
+#~ msgstr "Premere il pulsante BLU per il menu"
+
+#~ msgid "Execute"
+#~ msgstr "Eseguire"
+
+#~ msgid "No WiFi interface found!"
+#~ msgstr "Nessuna interfaccia WiFi trovata!"
+
+#~ msgid "Scan completed. Press GREEN to rescan"
+#~ msgstr "Scansione completata. Premere VERDE per ripetere la scansione"
+
+#~ msgid "Interface restarted. Press GREEN to restart again"
+#~ msgstr "Interfaccia riavviata. Premere VERDE per riavviare di nuovo"
+
+#~ msgid "Modules reloaded. Press GREEN to reload again"
+#~ msgstr "Moduli ricaricati. Premi VERDE per ricaricare di nuovo"
+
+#~ msgid "Logs checked. Press GREEN to check again"
+#~ msgstr "Registri controllati. Premi VERDE per controllare di nuovo"
+
+#~ msgid "Operation completed. Press BLUE for menu"
+#~ msgstr "Operazione completata. Premi BLU per il Menu"
+
+#~ msgid "Select Advanced WiFi Tool"
+#~ msgstr "Seleziona Strumento WiFi avanzato"
+
+#~ msgid "Reloading modules..."
+#~ msgstr "Ricaricamento dei moduli..."
+
+#~ msgid ""
+#~ "=== MODULE RELOAD ===\n"
+#~ "\n"
+#~ msgstr ""
+#~ "=== RICARICA MODULO ===\n"
+#~ "\n"
+
+#~ msgid ""
+#~ "Module reload functionality requires custom implementation for your "
+#~ "system."
+#~ msgstr ""
+#~ "La funzionalità di ricaricamento del modulo richiede un'implementazione "
+#~ "personalizzata per il tuo sistema."
+
+#~ msgid "Module Info"
+#~ msgstr "Informazioni Modulo"
+
+#~ msgid "Back to Tools"
+#~ msgstr "Torna agli Strumenti"
+
+#~ msgid "Rescan"
+#~ msgstr "Nuova scansione"
+
+#~ msgid "Scan failed or no networks found"
+#~ msgstr "Scansione non riuscita o nessuna rete trovata"
+
+#~ msgid "Channel information not available"
+#~ msgstr "Informazione canale non disponibile"
+
+#, python-format
+#~ msgid ""
+#~ "Current Connection:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Connessione attuale:\n"
+#~ "%s"
+
+#~ msgid "Current rate information not available"
+#~ msgstr "Informazioni sulla tariffa attuale non disponibili"
+
+#, python-format
+#~ msgid ""
+#~ "Encryption Keys:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Chiavi di crittografia:\n"
+#~ "%s"
+
+#~ msgid "Key information not available"
+#~ msgstr "Informazioni chiave non disponibili"
+
+#, python-format
+#~ msgid "Try: iwconfig %s | grep -i power"
+#~ msgstr "Prova: iwconfig %s | grep -i power"
+
+#, python-format
+#~ msgid "Try: iwconfig %s | grep -i retry"
+#~ msgstr "Prova: iwconfig %s | grep -i retry"
+
+#~ msgid "Interface may not be in AP mode"
+#~ msgstr "L'interfaccia potrebbe non essere in modalità AP"
+
+#~ msgid "Test in progress. Please wait..."
+#~ msgstr "Test in corso. Attendi..."
+
+#~ msgid "Configuration file not found"
+#~ msgstr "File di configurazione non trovato"
+
+#~ msgid "Connection failed - check configuration"
+#~ msgstr "Connessione fallita - controlla la configurazione"
+
+#, python-format
+#~ msgid "Successfully connected to %s"
+#~ msgstr "Connessione riuscita a %s"
+
+#~ msgid "Connected but no IP - check DHCP"
+#~ msgstr "Connesso ma nessun IP - controlla DHCP"
+
+#~ msgid "Connected to network but failed to get IP address"
+#~ msgstr "Connesso alla Rete ma non è riuscito a ottenere l'indirizzo IP"
+
+#, python-format
+#~ msgid "Connection error: %s"
+#~ msgstr "Errore di Connessione :  %s"
+
+#~ msgid "Select an advanced WiFi tool"
+#~ msgstr "Seleziona uno strumento WiFi avanzato"
+
+#~ msgid "Save"
+#~ msgstr "Salva"
+
+#~ msgid ""
+#~ "WiFi settings applied successfully\n"
+#~ "\n"
+#~ "Some changes may require interface restart."
+#~ msgstr ""
+#~ "Impostazioni WiFi applicate correttamente\n"
+#~ "\n"
+#~ "Alcune modifiche potrebbero richiedere il riavvio dell'interfaccia."
+
+#~ msgid ""
+#~ "No settings were applied\n"
+#~ "\n"
+#~ "Check interface availability and permissions."
+#~ msgstr ""
+#~ "Nessuna impostazione applicata.\n"
+#~ "\n"
+#~ "Verifica la disponibilità e le autorizzazioni dell'interfaccia."
+
+#~ msgid "Error applying settings: "
+#~ msgstr "Errore durante l'applicazione delle impostazioni: "
+
+#, fuzzy, python-brace-format
+#~| msgid "Connection failed to {}"
+#~ msgid "Configuration saved for {}"
+#~ msgstr "Connessione fallita a: {}"
+
+#~ msgid "Forget"
+#~ msgstr "Dimenticare"
+
+#, fuzzy
+#~| msgid "Error deleting items"
+#~ msgid "❌ Error detecting interface"
+#~ msgstr "Errore durante l'eliminazione degli elementi"
+
+#, fuzzy
+#~| msgid "Scanning for networks..."
+#~ msgid "🔄 Scanning for networks..."
+#~ msgstr "Scansione delle reti..."
+
+#, fuzzy
+#~| msgid "Scanning..."
+#~ msgid "Scanning... Please wait"
+#~ msgstr "Scansione..."
+
+#, fuzzy, python-brace-format
+#~| msgid "Selected: {} - Press OK to connect"
+#~ msgid "✅ CONNECTED to: {} - Press YELLOW to disconnect"
+#~ msgstr "Selezionato: {} - Premi OK per connetterti"
+
+#, fuzzy
+#~| msgid "Connected to {}"
+#~ msgid "Connected ✓"
+#~ msgstr "Connesso a: {}"
+
+#, fuzzy
+#~| msgid "Connection failed"
+#~ msgid "Connect (saved)"
+#~ msgstr "Connessione  fallita: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Found {} networks - Select one"
+#~ msgid "🌐 Found {} networks - Select with OK"
+#~ msgstr "Trovate {} reti - Selezionane una"
+
+#, python-brace-format
+#~ msgid "Found {} networks - Select one"
+#~ msgstr "Trovate {} reti - Selezionane una"
+
+#, fuzzy
+#~| msgid "Please select a channel first"
+#~ msgid "Please select a network first"
+#~ msgstr "Seleziona prima un canale"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connecting to {}..."
+#~ msgid "🔄 Connecting to {}..."
+#~ msgstr "Connessione a {}..."
+
+#, fuzzy, python-brace-format
+#~| msgid "Connected to {}"
+#~ msgid "✅ Connected to {}"
+#~ msgstr "Connesso a: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connection failed"
+#~ msgid "❌ Connection to {} failed"
+#~ msgstr "Connessione  fallita: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Ready to convert to M3U"
+#~ msgid "❌ Failed to connect to {}"
+#~ msgstr "Pronto per la conversione M3U"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connection error: {}"
+#~ msgid "❌ Connection error: {}"
+#~ msgstr "Errore di Connessione :  {}"
+
+#, fuzzy
+#~| msgid "Please enter password"
+#~ msgid "Please enter the password"
+#~ msgstr "Inserisci la password"
+
+#, fuzzy
+#~| msgid "Connection failed"
+#~ msgid "❌ Authentication failed"
+#~ msgstr "Connessione  fallita: {}"
+
+#, fuzzy
+#~| msgid "Connection failed"
+#~ msgid "❌ Connection failed"
+#~ msgstr "Connessione  fallita: {}"
+
+#, python-brace-format
+#~ msgid "Connection failed: {}"
+#~ msgstr "Connessione fallita: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "No matches found for: {}"
+#~ msgid "No saved password for {}"
+#~ msgstr "Nessuna corrispondenza trovata per: {}"
+
+#, fuzzy
+#~| msgid "Connect to WiFi networks"
+#~ msgid "❌ Not connected to any network"
+#~ msgstr "Connettiti alle reti WiFi"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connected to {}"
+#~ msgid ""
+#~ "Connected:\n"
+#~ "{}"
+#~ msgstr "Connesso a: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Password"
+#~ msgid "Password for {}"
+#~ msgstr "Password"
+
+#, fuzzy, python-brace-format
+#~| msgid "Please enter password"
+#~ msgid "Enter password for {}"
+#~ msgstr "Inserisci la password"
+
+#, fuzzy
+#~| msgid "No WiFi interface available"
+#~ msgid "WiFi interface is down. Enabling..."
+#~ msgstr "Nessuna interfaccia WiFi disponibile"
+
+#, fuzzy
+#~| msgid "Error deleting items"
+#~ msgid "Error detecting interface"
+#~ msgstr "Errore durante l'eliminazione degli elementi"
+
+#, fuzzy, python-brace-format
+#~| msgid "Backup failed: {}"
+#~ msgid "Scan failed: {}"
+#~ msgstr "Backup non riuscito: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connected to {}"
+#~ msgid "Already connected to: {}"
+#~ msgstr "Connesso a: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connected to {}"
+#~ msgid "Connect to {}"
+#~ msgstr "Connesso a: {}"
+
+#, fuzzy
+#~| msgid "Connection failed"
+#~ msgid "Authentication failed"
+#~ msgstr "Connessione  fallita: {}"
+
+#, fuzzy, python-brace-format
+#~| msgid "Please enter password"
+#~ msgid "Enter password for: {}"
+#~ msgstr "Inserisci la password"
+
+#, fuzzy, python-brace-format
+#~| msgid "Connected to {} (no IP)"
+#~ msgid ""
+#~ "Connected to: {}\n"
+#~ "Signal: {} dBm | IP: {}"
+#~ msgstr "Connesso a {} (nessun IP)"
+
+#, fuzzy, python-format
+#~| msgid "Error opening plugin information: %s"
+#~ msgid "Error opening password dialog: %s"
+#~ msgstr "Errore durante l'apertura delle informazioni del plugin: %s"
+
+#, fuzzy, python-format
+#~| msgid ""
+#~| "Error opening file browser:\n"
+#~| "%s"
+#~ msgid "Error forgetting network: %s"
+#~ msgstr ""
+#~ "Impossibile aprire il file browser\n"
+#~ "%s"
+
+#, fuzzy, python-format
+#~| msgid "Connection error: {}"
+#~ msgid "Disconnect error: %s"
+#~ msgstr "Errore di Connessione :  {}"
+
+#, fuzzy, python-format
+#~| msgid "Error opening plugin information: %s"
+#~ msgid "Error showing connection info: %s"
+#~ msgstr "Errore durante l'apertura delle informazioni del plugin: %s"
+
+#, python-format
+#~ msgid "Error: %s"
+#~ msgstr "Errore: %s"
+
+#, fuzzy, python-brace-format
+#~| msgid "Selected: {} - Press OK to connect"
+#~ msgid "✅ Connected to {} - Press YELLOW to disconnect"
+#~ msgstr "Selezionato: {} - Premi OK per connetterti"
+
+#~ msgid "System Tools"
+#~ msgstr "Strumenti di sistema"
+
+#~ msgid "System-level WiFi tools"
+#~ msgstr "Strumenti WiFi a livello di sistema"
+
+#, fuzzy
+#~| msgid "Quick Test"
+#~ msgid "Quick Speed Test"
+#~ msgstr "Test rapido"
+
+#~ msgid "Test WiFi Connectivity"
+#~ msgstr "Testare la connettività WiFi"
+
+#~ msgid "Select a system tool to run"
+#~ msgstr "Seleziona uno strumento di sistema da eseguire"
+
+#~ msgid "System WiFi Tools"
+#~ msgstr "Strumenti di sistema WiFi"
+
+#~ msgid "Restarting WiFi interface..."
+#~ msgstr "Riavvio dell'interfaccia WiFi..."
+
+#~ msgid "Reloading WiFi modules..."
+#~ msgstr "Ricarica Modulo WiFi..."
+
+#~ msgid "No WiFi modules found"
+#~ msgstr "Nessun modulo WiFi trovato"
+
+#~ msgid "Connectivity Test"
+#~ msgstr "Test di connettività"
+
+#~ msgid "Kernel WiFi Logs"
+#~ msgstr "Registri WiFi del kernel"
+
+#~ msgid "No WiFi-related kernel messages found"
+#~ msgstr "Nessun messaggio kernel relativo al WiFi trovato"
+
+#, fuzzy
+#~| msgid "Quick Test"
+#~ msgid "Quick Test Results"
+#~ msgstr "Test rapido"
+
+#, fuzzy, python-brace-format
+#~| msgid "Backup failed: {}"
+#~ msgid "Quick test failed: {}"
+#~ msgstr "Backup non riuscito: {}"
+
+#, fuzzy, python-format
+#~| msgid "Scan error: "
+#~ msgid "Scan error: %s"
+#~ msgstr "Errore scansione: "
+
+#, fuzzy, python-format
+#~| msgid "Connection error: {}"
+#~ msgid "Channel info error: %s"
+#~ msgstr "Errore di Connessione :  {}"
+
+#, fuzzy, python-format
+#~| msgid "Encryption Info"
+#~ msgid "Encryption info error: %s"
+#~ msgstr "Informazioni sulla crittografia"
+
+#, fuzzy, python-format
+#~| msgid "XSPF conversion error: %s"
+#~ msgid "AP info error: %s"
+#~ msgstr "Errore di conversione XSPF: %s"
+
+#, fuzzy, python-format
+#~| msgid "Conversion failed: %s"
+#~ msgid "Restart failed: %s"
+#~ msgstr "Esportazione fallita: %s"
+
+#, fuzzy, python-format
+#~| msgid "Conversion failed: %s"
+#~ msgid "Module operation failed: %s"
+#~ msgstr "Esportazione fallita: %s"
+
+#~ msgid "Please wait..."
+#~ msgstr "Attendi prego..."
+
+#, fuzzy
+#~| msgid "Tool not available"
+#~ msgid "Speedtest module not available"
+#~ msgstr "Strumento non disponibile"
+
+#, fuzzy
+#~| msgid "Select Bouquet file to convert"
+#~ msgid "❌ Speedtest failed to complete"
+#~ msgstr "Seleziona il file Bouquet da convertire"
+
+#, fuzzy
+#~| msgid "Testing connectivity..."
+#~ msgid "🌐 Testing connectivity...\n"
+#~ msgstr "Test di connettività..."
+
+#~ msgid "Encrypted"
+#~ msgstr "Criptato"
+
+#, python-brace-format
+#~ msgid "Selected: {} | {} | {} dBm"
+#~ msgstr "Selezionato: {} | {} | {} dBm"
+
+#~ msgid "Select a network to connect"
+#~ msgstr "Seleziona una rete a cui connetterti"
+
+#~ msgid "Temporary"
+#~ msgstr "Temp"
+
+#~ msgid "Single Bouquet"
+#~ msgstr "Bouquet Singolo"
+
+#~ msgid "Multiple Bouquets"
+#~ msgstr "Bouquets Multipli"
+
+#~ msgid "Top"
+#~ msgstr "In Alto"
+
+#~ msgid "Bottom"
+#~ msgstr "In Basso"
+
+#~ msgid "EPGShare Mode"
+#~ msgstr "Modalità EPGShare"
+
+#~ msgid "Standard Mode"
+#~ msgstr "Modalità Standard"
+
+#~ msgid "Only DVB"
+#~ msgstr "Solo  DVB"
+
+#~ msgid "Only Rytec"
+#~ msgstr "Solo Rytec"
+
+#~ msgid "Only DTT"
+#~ msgstr "Solo DTT"
+
+#~ msgid "M3U ➔ Enigma2 Bouquets"
+#~ msgstr "M3U ➔ Bouquets Enigma2"
+
+#~ msgid "Enigma2 Bouquets ➔ M3U"
+#~ msgstr "Bouquet Enigma2 ➔ M3U"
+
+#~ msgid "JSON ➔ Enigma2 Bouquets"
+#~ msgstr "JSON ➔ Bouquets Enigma2"
+
+#~ msgid "XSPF ➔ M3U Playlist"
+#~ msgstr "XSPF ➔ Playlist M3U"
+
+#~ msgid "Remove M3U Bouquets"
+#~ msgstr "Rimuovere Bouquets M3U"
+
+#~ msgid "Plugin Information"
+#~ msgstr "Informazioni sul Plugin"
+
+#~ msgid "We're ready: what do you want to do?"
+#~ msgstr "Siamo pronti: cosa vuoi fare?"
+
+#~ msgid "Remove Bouquets"
+#~ msgstr "Rimuovere Bouquet"
+
+#~ msgid "Press RED to select file"
+#~ msgstr "Premere ROSSO per selezionare il file"
+
+#~ msgid "EPGImport plugin not found"
+#~ msgstr "Plugin EPGImport non trovato"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Removed {count} bouquet(s):\n"
+#~ "{files}"
+#~ msgstr ""
+#~ "Rimossi {count} bouquet:\n"
+#~ "{files}"
+
+#~ msgid "No M3UConverter bouquets found to remove."
+#~ msgstr "Nessun bouquet M3UConverter trovato da rimuovere."
+
+#~ msgid "M3U to Enigma2 Bouquet Conversion"
+#~ msgstr "Conversione da M3U in Enigma2 Bouquet"
+
+#~ msgid "Enigma2 Bouquet to M3U Conversion"
+#~ msgstr "Conversione da Enigma2 Bouquet in M3U"
+
+#~ msgid "JSON to Enigma2 Bouquet Conversion"
+#~ msgstr "Conversione da JSON in Enigma2 Bouquet"
+
+#~ msgid "JSON to M3U Conversion"
+#~ msgstr "Conversione da JSON a M3U"
+
+#~ msgid "XSPF to M3U Playlist Conversion"
+#~ msgstr "Conversione da XSPF in M3U"
+
+#~ msgid "M3U to JSON Conversion"
+#~ msgstr "Conversione da M3U in JSON"
+
+#~ msgid "Ready"
+#~ msgstr "Pronto"
+
+#, python-format
+#~ msgid "Ready: Select the file from the %s you configured in settings."
+#~ msgstr "Pronto: seleziona il file dal %s configurato nelle impostazioni."
+
+#~ msgid "No file selected for conversion"
+#~ msgstr "Nessun file selezionato per la conversione %s"
+
+#~ msgid "Convert M3U to TV"
+#~ msgstr "Converti M3U in TV"
+
+#~ msgid "Convert TV to M3U"
+#~ msgstr "Converti TV in M3U"
+
+#~ msgid "Convert JSON to TV"
+#~ msgstr "Converti JSON in TV"
+
+#~ msgid "Convert JSON to M3U"
+#~ msgstr "Converti JSON in M3U"
+
+#~ msgid "Convert XSPF to M3U"
+#~ msgstr "Converti XSPF in M3U"
+
+#~ msgid "Convert M3U to JSON"
+#~ msgstr "Converti M3U in JSON"
+
+#~ msgid "Convert"
+#~ msgstr "Converti"
+
+#~ msgid "Conversion in progress..."
+#~ msgstr "Conversione in corso..."
+
+#~ msgid "Unsupported conversion type"
+#~ msgstr "Tipo di conversione non supportato"
+
+#~ msgid "Manual editing completed - ready for conversion"
+#~ msgstr "Modifica manuale completata - pronto per la conversione"
+
+#~ msgid "Invalid .tv item format"
+#~ msgstr "Formato file .tv non valido"
+
+#~ msgid "Invalid .m3u item format"
+#~ msgstr "Formato file .m3u non valido"
+
+#, python-format
+#~ msgid "Playing: %s"
+#~ msgstr "Riproduzione: %s"
+
+#~ msgid "📋 Plugin Info"
+#~ msgstr "📋 Informazioni sul plugin"
+
+#~ msgid "📊 EPG Cache Statistics"
+#~ msgstr "📊 Statistiche della cache EPG"
+
+#~ msgid "💾 Create Backup"
+#~ msgstr "💾 Crea backup"
+
+#~ msgid "🔄 Reload EPG Database"
+#~ msgstr "🔄 Ricarica il database EPG"
+
+#~ msgid "🔄 Reload Services"
+#~ msgstr "🔄 Ricarica Servizi"
+
+#~ msgid "🧹 Clear EPG Cache"
+#~ msgstr "🧹 Cancella la cache EPG"
+
+#~ msgid "🗑️ Clear Log File"
+#~ msgstr "🗑️ Cancella file di registro"
+
+#~ msgid "🗃️ === Manual Database Management ==="
+#~ msgstr "🗃️ === Gestione manuale del database ==="
+
+#~ msgid "✏️ Open Database Editor"
+#~ msgstr "✏️ Apri l'editor del database"
+
+#~ msgid "👁️ View Manual Database"
+#~ msgstr "👁️ Visualizza il database manuale"
+
+#~ msgid "📝 Manual Match Editing"
+#~ msgstr "📝 Modifica manuale delle Corrispondenze"
+
+#~ msgid "📤 Export Manual Database"
+#~ msgstr "📤 Esporta database manuale"
+
+#~ msgid "📥 Import Manual Database"
+#~ msgstr "📥 Importa database manuale"
+
+#~ msgid "🧹 Clean Manual Database"
+#~ msgstr "🧹 Pulisci database manuale"
+
+#~ msgid ""
+#~ "No conversion statistics available.\n"
+#~ "Run a conversion first to see statistics."
+#~ msgstr ""
+#~ "Nessuna statistica di conversione disponibile.\n"
+#~ "Esegui prima una conversione per visualizzare le statistiche."
+
+#~ msgid "No conversion statistics available."
+#~ msgstr "Nessuna statistica di conversione disponibile."
+
+#~ msgid "Run a conversion first to see statistics."
+#~ msgstr "Esegui prima una conversione per visualizzare le statistiche."
+
+#, python-brace-format
+#~ msgid "🎯 TOTAL CHANNELS: {}"
+#~ msgstr "🎯 CANALI TOTALI: {}"
+
+#, python-brace-format
+#~ msgid "📈 EPG COVERAGE: {:.1f}%"
+#~ msgstr "📈 COPERTURA EPG: {:.1f}%"
+
+#~ msgid "🔧 MATCH BREAKDOWN:"
+#~ msgstr "🔧 ANALISI CORRISPONDENZE::"
+
+#, python-brace-format
+#~ msgid "• 🛰️ Rytec: {} ({:.1f}%)"
+#~ msgstr "• 🛰️ Rytec: {} ({:.1f}%)"
+
+#, python-brace-format
+#~ msgid "• 📡 DVB-S: {} ({:.1f}%)"
+#~ msgstr "• 📡 DVB-S: {} ({:.1f}%)"
+
+#, python-brace-format
+#~ msgid "• 📺 DVB-T: {} ({:.1f}%)"
+#~ msgstr "• 📺 DVB-T: {} ({:.1f}%)"
+
+#, python-brace-format
+#~ msgid "• 💾 Manual DB: {} ({:.1f}%)"
+#~ msgstr "• 💾 DB manuale: {} ({:.1f}%)"
+
+#, python-brace-format
+#~ msgid "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+#~ msgstr "• 🔌 IPTV Fallback: {} ({:.1f}%)"
+
+#~ msgid "💾 CACHE PERFORMANCE:"
+#~ msgstr "💾 PRESTAZIONI DELLA CACHE:"
+
+#, python-brace-format
+#~ msgid "• Miss: {}"
+#~ msgstr "• Mancanti: {}"
+
+#, python-brace-format
+#~ msgid "• Size: {} entries"
+#~ msgstr "• Dimensione: {} voci"
+
+#~ msgid "🗄️ DATABASE INFO:"
+#~ msgstr "🗄️ INFO DATABASE:"
+
+#, python-brace-format
+#~ msgid "• Rytec: {} channels"
+#~ msgstr "• Rytec: {} canali"
+
+#, python-brace-format
+#~ msgid "• DVB: {} channels"
+#~ msgstr "• DVB: {} canali"
+
+#~ msgid "EPG database reloaded successfully!"
+#~ msgstr "Database EPG ricaricato con successo!"
+
+#~ msgid "Failed to initialize EPG mapper - check logs"
+#~ msgstr "Impossibile inizializzare il mapper EPG: controllare i registri"
+
+#, python-brace-format
+#~ msgid "Error reloading EPG database: {}"
+#~ msgstr "Errore durante il ricaricamento del database EPG: {}"
+
+#, python-brace-format
+#~ msgid "EPG cache cleared! {} entries removed"
+#~ msgstr "Cache EPG cancellata! {} voci rimosse"
+
+#~ msgid "Error clearing EPG cache"
+#~ msgstr "Errore durante la cancellazione della cache EPG"
+
+#~ msgid "EPG mapper not initialized"
+#~ msgstr "EPG mapper non inizializzato"
+
+#~ msgid "Service reload initiated"
+#~ msgstr "Ricaricamento del servizio avviato"
+
+#~ msgid ""
+#~ "Service reload command sent successfully.\n"
+#~ "Bouquets should appear shortly."
+#~ msgstr ""
+#~ "Comando di ricarica del servizio inviato con successo.\n"
+#~ "I bouquet dovrebbero apparire a breve."
+
+#~ msgid "Error initiating service reload"
+#~ msgstr "Errore durante l'avvio del ricaricamento del servizio"
+
+#~ msgid "✏️ Edit this mapping"
+#~ msgstr "✏️ Modifica questa mappatura"
+
+#~ msgid "🗑️ Delete this mapping"
+#~ msgstr "🗑️ Elimina questa mappatura"
+
+#~ msgid "🔙 Back"
+#~ msgstr "🔙 Torna"
+
+#, python-brace-format
+#~ msgid "Action for: {}"
+#~ msgstr "Azione per: {}"
+
+#, python-brace-format
+#~ msgid "Manual Corrections ({} total)"
+#~ msgstr "Correzioni manuali ({} totali)"
+
+#, python-brace-format
+#~ msgid ""
+#~ "This will delete ALL manual corrections.\n"
+#~ "\n"
+#~ "Total corrections: {}\n"
+#~ "This action cannot be undone.\n"
+#~ "\n"
+#~ "Are you sure?"
+#~ msgstr ""
+#~ "Questa operazione eliminerà TUTTE le correzioni manuali.\n"
+#~ "\n"
+#~ "Correzioni totali: {}\n"
+#~ "Questa azione non può essere annullata.\n"
+#~ "\n"
+#~ "Sei sicuro?"
+
+#~ msgid "Manual database cleared"
+#~ msgstr "Database manuale cancellato"
+
+#~ msgid "Error clearing database"
+#~ msgstr "Errore durante la cancellazione del database"
+
+#~ msgid "No manual corrections to export"
+#~ msgstr "Nessuna correzione manuale da esportare"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Manual database exported successfully!\n"
+#~ "\n"
+#~ "File: {}\n"
+#~ "Location: {}\n"
+#~ "Corrections: {}\n"
+#~ "Size: {} bytes"
+#~ msgstr ""
+#~ "Database manuale esportato correttamente!\n"
+#~ "\n"
+#~ "File: {}\n"
+#~ "Posizione: {}\n"
+#~ "Correzioni: {}\n"
+#~ "Dimensione: {} byte"
+
+#~ msgid "Database Directory"
+#~ msgstr "Elenco dei database"
+
+#~ msgid "Temporary Files"
+#~ msgstr "File temporanei"
+
+#, python-brace-format
+#~ msgid ""
+#~ "No database files found in:\n"
+#~ "{}"
+#~ msgstr ""
+#~ "Nessun file database trovato in:\n"
+#~ "{}"
+
+#~ msgid "🔙 Back to locations"
+#~ msgstr "🔙 Torna alle posizioni"
+
+#, python-brace-format
+#~ msgid "Select file to import from {}"
+#~ msgstr "Seleziona il file da importare da {}"
+
+#~ msgid "Log file cleared successfully"
+#~ msgstr "File di registro cancellato correttamente"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Delete manual correction for:\n"
+#~ "{}\n"
+#~ "\n"
+#~ "This action cannot be undone."
+#~ msgstr ""
+#~ "Elimina correzione manuale per:\n"
+#~ "{}\n"
+#~ "\n"
+#~ "Questa azione non può essere annullata."
+
+#~ msgid "Invalid database file structure"
+#~ msgstr "Struttura del file di database non valida"
+
+#~ msgid "replaced"
+#~ msgstr "sostituito"
+
+#~ msgid "merged"
+#~ msgstr "unito"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Database import successful!\n"
+#~ "\n"
+#~ "{} mappings {}.\n"
+#~ "Total mappings now: {}\n"
+#~ "Mode: {}"
+#~ msgstr ""
+#~ "Importazione del database riuscita!\n"
+#~ "\n"
+#~ "{} mappature {}.\n"
+#~ "Totale mappature ora: {}\n"
+#~ "Modalità: {}"
+
+#~ msgid "Error saving imported database"
+#~ msgstr "Errore durante il salvataggio del database importato"
+
+#, python-brace-format
+#~ msgid "Error finalizing import: {}"
+#~ msgstr "Errore durante la finalizzazione dell'importazione: {}"
+
+#~ msgid "📊 IMPORT PREVIEW"
+#~ msgstr "📊 ANTEPRIMA IMPORTAZIONE"
+
+#~ msgid "📈 Statistics:"
+#~ msgstr "📈 Statistiche:"
+
+#, python-brace-format
+#~ msgid "• Total in import file: {}"
+#~ msgstr "• Totale nel file di importazione: {}"
+
+#, python-brace-format
+#~ msgid "• New mappings: {}"
+#~ msgstr "• Nuove mappature: {}"
+
+#, python-brace-format
+#~ msgid "• Duplicate mappings: {}"
+#~ msgstr "• Mappature duplicate: {}"
+
+#, python-brace-format
+#~ msgid "• Current total: {}"
+#~ msgstr "• Totale attuale: {}"
+
+#, python-brace-format
+#~ msgid "🆕 New mappings ({}):"
+#~ msgstr "🆕 Nuove mappature ({}):"
+
+#, python-brace-format
+#~ msgid "🔄 Duplicates ({}):"
+#~ msgstr "🔄 Duplicati ({}):"
+
+#, python-brace-format
+#~ msgid "🔄 Replace All ({} mappings)"
+#~ msgstr "🔄 Sostituisci tutto ({} mappature)"
+
+#~ msgid "➕ Merge (keep both)"
+#~ msgstr "➕ Unisci (mantieni entrambi)"
+
+#~ msgid "📊 Preview Changes"
+#~ msgstr "📊 Anteprima delle modifiche"
+
+#, python-brace-format
+#~ msgid "Import {} mappings from {}"
+#~ msgstr "Importa {} mappature da {}"
+
+#~ msgid "Invalid selection"
+#~ msgstr "Selezione non valida"
+
+#~ msgid "Processing selection..."
+#~ msgstr "Elaborazione della selezione..."
+
+#~ msgid "Ready to convert"
+#~ msgstr "Pronto per la conversione"
+
+#, python-format
+#~ msgid "Loaded first %d channels. Press Green to convert."
+#~ msgstr "Caricati i primi %d canali. Premi Verde per convertire."
+
+#, python-brace-format
+#~ msgid "Large file detected: {:.1f}MB. Processing first {} channels..."
+#~ msgstr ""
+#~ "Rilevato file di grandi dimensioni: {:.1f}MB. Elaborazione dei primi {} "
+#~ "canali..."
+
+#~ msgid "No IPTV channels found in the bouquet"
+#~ msgstr "Nessun canale IPTV trovato nel bouquet"
+
+#, python-format
+#~ msgid ""
+#~ "Error parsing JSON file. Please check the format.\n"
+#~ "\n"
+#~ "Error: %s"
+#~ msgstr ""
+#~ "Errore durante l'analisi del file JSON. Controllare il formato.\n"
+#~ "\n"
+#~ "Errore: %s"
+
+#~ msgid "Conversion already in progress"
+#~ msgstr "Conversione già in corso"
+
+#, python-brace-format
+#~ msgid "Exporting: {name} ({percent}%)"
+#~ msgstr "Esportazione: {name} ({percent}%)"
+
+#, python-format
+#~ msgid "tv_to_m3u Conversion error: %s"
+#~ msgstr "errore di conversione TVM3U: %s"
+
+#, python-brace-format
+#~ msgid "Converting: {title} ({percent}%)"
+#~ msgstr "Conversione: {title} ({percent}%)"
+
+#~ msgid "No valid channels found in the JSON file"
+#~ msgstr "Nessun canale valido trovato nel file JSON"
+
+#, python-brace-format
+#~ msgid "Exporting: {title} ({percent}%)"
+#~ msgstr "Esportazione: {title} ({percent}%)"
+
+#~ msgid "Invalid XSPF file"
+#~ msgstr "File XSPF non valido"
+
+#~ msgid "Match"
+#~ msgstr "Affinità"
+
+#~ msgid "Error processing conversion result"
+#~ msgstr "Errore durante l'avvio della conversione"
+
+#, python-brace-format
+#~ msgid ""
+#~ "✅ CONVERSION COMPLETED SUCCESSFULLY\n"
+#~ "\n"
+#~ "📁 Bouquet: {}\n"
+#~ "🕒 Completed at: {}\n"
+#~ "📍 Location: /etc/enigma2/userbouquet.*.tv\n"
+#~ "\n"
+#~ "Press OK to continue"
+#~ msgstr ""
+#~ "✅ CONVERSIONE COMPLETATA CON SUCCESSO\n"
+#~ "\n"
+#~ "📁 Bouquet: {}\n"
+#~ "🕒 Completato alle: {}\n"
+#~ "📍 Posizione: /etc/enigma2/userbouquet.*.tv\n"
+#~ "\n"
+#~ "Premi OK per continuare"
+
+#~ msgid "🎯 CONVERSION COMPLETE"
+#~ msgstr "🎯 CONVERSIONE COMPLETATA"
+
+#, python-brace-format
+#~ msgid "📊 Total channels in file: {}"
+#~ msgstr "📊 Numero totale di canali nel file: {}"
+
+#, python-brace-format
+#~ msgid "✅ Valid channels processed: {}"
+#~ msgstr "✅ Canali validi elaborati: {}"
+
+#, python-brace-format
+#~ msgid "🚫 Skipped channels: {}"
+#~ msgstr "🚫 Canali saltati: {}"
+
+#, python-brace-format
+#~ msgid "🎯 Effective EPG matches: {}"
+#~ msgstr "🎯 Corrispondenze EPG efficaci: {}"
+
+#, python-brace-format
+#~ msgid "📈 EFFECTIVE EPG coverage: {}"
+#~ msgstr "📈 Copertura EPG EFFICACE: {}"
+
+#, python-brace-format
+#~ msgid "✏️ Manual edits applied: {}"
+#~ msgstr "✏️ Modifiche manuali applicate: {}"
+
+#, python-brace-format
+#~ msgid "🗄️ Database mode: {}"
+#~ msgstr "🗄️ Modalità database: {}"
+
+#, python-brace-format
+#~ msgid "🛰️ Rytec EPG matches: {}"
+#~ msgstr "🛰️ Corrispondenze Rytec EPG: {}"
+
+#, python-brace-format
+#~ msgid "📺 DVB EPG matches: {}"
+#~ msgstr "📺 Corrispondenze EPG DVB: {}"
+
+#, python-brace-format
+#~ msgid "📡 DVB-T EPG matches: {}"
+#~ msgstr "📡 Corrispondenze EPG DVB-T: {}"
+
+#, python-brace-format
+#~ msgid "🔌 Fallback (no EPG): {}"
+#~ msgstr "🔌 Fallback (senza EPG): {}"
+
+#, python-brace-format
+#~ msgid "   (Based on selected database mode: {})"
+#~ msgstr "   (In base alla modalità di database selezionata: {})"
+
+#, python-brace-format
+#~ msgid "💾 Cache efficiency: {}"
+#~ msgstr "💾 Efficienza della cache: {}"
+
+#, python-brace-format
+#~ msgid "🔍 Cache size: {} entries"
+#~ msgstr "🔍 Dimensione cache: {} voci"
+
+#, python-brace-format
+#~ msgid "🗄️ Rytec channels in DB: {}"
+#~ msgstr "🗄️ Canali Rytec nel DB: {}"
+
+#, python-brace-format
+#~ msgid "📡 DVB channels in DB: {}"
+#~ msgstr "📡 Canali DVB nel DB: {}"
+
+#, python-brace-format
+#~ msgid "📁 File size: {}"
+#~ msgstr "📁 Dimensione del file: {}"
+
+#, python-brace-format
+#~ msgid "💾 Manual DB matches: {}"
+#~ msgstr "💾 Corrispondenze manuali del DB: {}"
+
+#~ msgid "   (Reused previous manual corrections)"
+#~ msgstr " (Riutilizzate le precedenti correzioni manuali)"
+
+#, python-brace-format
+#~ msgid "⏱️ Conversion type: {}"
+#~ msgstr "⏱️Tipo di Conversione: {}"
+
+#~ msgid "✅ Status: Completed successfully"
+#~ msgstr "✅ Stato: Completato con successo"
+
+#~ msgid "❌ Error generating statistics"
+#~ msgstr "❌ Errore durante la generazione delle statistiche"
+
+#~ msgid "Conversion cancelled"
+#~ msgstr "Conversione fallita"
+
+#~ msgid "Playback error"
+#~ msgstr "Errore di riproduzione"
+
+#~ msgid "No conversion data available. Please run a conversion first."
+#~ msgstr ""
+#~ "Nessun dato di conversione disponibile. Eseguire prima una conversione."
+
+#~ msgid "Ready for next operation"
+#~ msgstr "Pronto per la prossima operazione"
+
+#~ msgid "Manual EPG Match Editor"
+#~ msgstr "Editor Corrispondenze EPG manuale"
+
+#~ msgid "Select a channel to correct the match"
+#~ msgstr "Seleziona un canale per correggere la corrispondenza"
+
+#~ msgid "Undo"
+#~ msgstr "Annulla"
+
+#~ msgid "Reset"
+#~ msgstr "Ripristina"
+
+#~ msgid "No MANUAL changes to save"
+#~ msgstr "Nessuna modifica MANUALE da salvare"
+
+#, python-brace-format
+#~ msgid "Saved {} MANUAL corrections"
+#~ msgstr "Salvate {} correzioni manuali"
+
+#~ msgid "No MANUAL corrections saved"
+#~ msgstr "Nessuna correzione MANUALE salvata"
+
+#~ msgid ""
+#~ "You have unsaved manual changes.\n"
+#~ "\n"
+#~ "Do you want to save before closing?"
+#~ msgstr ""
+#~ "Hai modifiche manuali non salvate.\n"
+#~ "\n"
+#~ "Vuoi salvare prima di chiudere?"
+
+#, python-brace-format
+#~ msgid "EPG Coverage: {}/{} channels ({:.1f}%)"
+#~ msgstr "Copertura EPG: {}/{} canali ({:.1f}%)"
+
+#, python-brace-format
+#~ msgid "Channel: {} | {} | Match: {} | Press RIGHT for matches"
+#~ msgstr ""
+#~ "Canale: {} | {} | Corrispondenza: {} | Premi DESTRA per le corrispondenze"
+
+#, python-brace-format
+#~ msgid "Searching matches for: {}..."
+#~ msgstr "Ricerca corrispondenze per: {}..."
+
+#, python-brace-format
+#~ msgid "Found {} matches so far for: {} | Searching..."
+#~ msgstr "Trovate finora {} corrispondenze per: {} | Ricerca in corso..."
+
+#~ msgid "First select a match from the right list (use RIGHT arrow)"
+#~ msgstr ""
+#~ "Per prima cosa seleziona una corrispondenza dall'elenco a destra (usa la "
+#~ "freccia DESTRA)"
+
+#~ msgid "Please select a valid match from the right list"
+#~ msgstr "Seleziona una corrispondenza valida dall'elenco a destra"
+
+#, python-brace-format
+#~ msgid "EPG assigned: {} | {}"
+#~ msgstr "EPG assegnato: {} | {}"
+
+#~ msgid "No actions to undo"
+#~ msgstr "Nessuna azione da annullare"
+
+#, python-brace-format
+#~ msgid "Undo: Restored previous state for {}"
+#~ msgstr "Annulla: ripristinato lo stato precedente per {}"
+
+#~ msgid "Error: Channel index out of range"
+#~ msgstr "Errore: indice del canale fuori intervallo"
+
+#, python-brace-format
+#~ msgid "Match reset for: {}"
+#~ msgstr "Reimpostazione della corrispondenza per: {}"
+
+#~ msgid "Select a channel to edit (use OK or RIGHT to go to matches)"
+#~ msgstr ""
+#~ "Seleziona un canale da modificare (usa OK o DESTRA per andare alle "
+#~ "corrispondenze)"
+
+#~ msgid "No channels available"
+#~ msgstr "Nessun canale disponibile"
+
+#~ msgid "Select a match and press OK to assign"
+#~ msgstr "Seleziona una corrispondenza e premi OK per assegnarla"
+
+#~ msgid "No matches found - try different search"
+#~ msgstr "Nessuna corrispondenza trovata - prova una ricerca diversa"
+
+#~ msgid "Manual Database Editor"
+#~ msgstr "Editor Database Manuale"
+
+#~ msgid "Loading database..."
+#~ msgstr "Caricamento database..."
+
+#~ msgid "Delete"
+#~ msgstr "Elimina"
+
+#~ msgid "Duplicates"
+#~ msgstr "Duplicati"
+
+#~ msgid "Selection mode active. Select items with OK"
+#~ msgstr "Modalità di selezione attiva. Selezionare gli elementi con OK"
+
+#~ msgid "Selection mode: Select items with OK"
+#~ msgstr "Modalità di selezione: selezionare gli elementi con OK"
+
+#~ msgid "Selection mode off"
+#~ msgstr "Modalità di selezione disattivata"
+
+#~ msgid "No mappings available"
+#~ msgstr "Nessuna mappatura disponibile"
+
+#~ msgid "No duplicates found in the database"
+#~ msgstr "Nessun duplicato nel database"
+
+#~ msgid ">>> SELECTION MODE - Select items with OK"
+#~ msgstr ">>> MODALITÀ DI SELEZIONE - Seleziona gli elementi con OK"
+
+#, python-brace-format
+#~ msgid ">>> {} duplicate groups, {} total mappings"
+#~ msgstr ">>> {} gruppi duplicati, {} mappature totali"
+
+#~ msgid ">>> DUPLICATES VIEW"
+#~ msgstr ">>> VISUALIZZAZIONE DUPLICATI"
+
+#, python-brace-format
+#~ msgid ">>> {} groups, {} mappings total"
+#~ msgstr ">>> {} gruppi, {} mappature totali"
+
+#, python-brace-format
+#~ msgid "--- {} ({} duplicates) ---"
+#~ msgstr "--- {} ({} duplicati) ---"
+
+#~ msgid "All Mappings"
+#~ msgstr "Mappature"
+
+#, python-brace-format
+#~ msgid "SELECTION MODE: {} items selected"
+#~ msgstr "MODALITÀ DI SELEZIONE: {} elementi selezionati"
+
+#, python-brace-format
+#~ msgid " - {} duplicate groups"
+#~ msgstr " - {} gruppi duplicati"
+
+#, python-brace-format
+#~ msgid "DUPLICATES: {} groups, {} mappings"
+#~ msgstr "DUPLICATI: {} gruppi, {} mappature"
+
+#, python-brace-format
+#~ msgid "ALL MAPPINGS: {} total"
+#~ msgstr "TUTTE LE MAPPATURA: {} totale"
+
+#~ msgid "No items selected for deletion"
+#~ msgstr "Nessun file selezionato per l'eliminazione"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Delete {} selected items?\n"
+#~ "\n"
+#~ "This action cannot be undone."
+#~ msgstr ""
+#~ "Eliminare {} elementi selezionati?\n"
+#~ "\n"
+#~ "Questa azione non può essere annullata."
+
+#, python-brace-format
+#~ msgid "Deleted {} items. Still in selection mode."
+#~ msgstr "{} elementi eliminati. Ancora in modalità selezione."
+
+#, python-brace-format
+#~ msgid "Deleted {} items. No more duplicates."
+#~ msgstr "Eliminati {} elementi. Non ci sono più duplicati."
+
+#, python-brace-format
+#~ msgid "Deleted {} items"
+#~ msgstr "{} elementi eliminati"
+
+#~ msgid "Please select a mapping (not a group header)"
+#~ msgstr "Seleziona una mappatura (non un'intestazione di gruppo)"
+
+#~ msgid "Please select a mapping to delete"
+#~ msgstr "Seleziona una mappatura da eliminare"
+
+#, python-brace-format
+#~ msgid ""
+#~ "Delete manual mapping?\n"
+#~ "\n"
+#~ "Channel: {}\n"
+#~ "Type: {}\n"
+#~ "\n"
+#~ "This action cannot be undone."
+#~ msgstr ""
+#~ "Eliminare la mappatura manuale?\n"
+#~ "\n"
+#~ "Canale: {}\n"
+#~ "Tipo: {}\n"
+#~ "\n"
+#~ "Questa azione non può essere annullata."
+
+#~ msgid "Mapping deleted successfully"
+#~ msgstr "Mappatura cancellata con successo"
+
+#~ msgid "Error deleting mapping"
+#~ msgstr "Errore durante l'eliminazione della mappatura"
+
+#~ msgid ""
+#~ "You have unsaved changes in the database.\n"
+#~ "\n"
+#~ "Do you want to save before closing?"
+#~ msgstr ""
+#~ "Ci sono modifiche non salvate nel database.\n"
+#~ "\n"
+#~ "Vuoi salvare prima di chiudere?"
+
+#, python-format
+#~ msgid "Archimede Universal Converter v.%s"
+#~ msgstr "Archimede Universal Converter v.%s"
+
+#~ msgid "Prev"
+#~ msgstr "Precedente"
+
+#~ msgid "Next"
+#~ msgstr "Successivo"
+
+#, python-brace-format
+#~ msgid "Archimede Universal Converter by Lululla v.{version} - {page}"
+#~ msgstr "Archimede Universal Converter by Lululla v.{version} - {page}"
+
+#~ msgid "Universal Converter"
+#~ msgstr "Convertitore Universale"
+
+#~ msgid "Convert between M3U and Enigma2 bouquets"
+#~ msgstr "Convertire tra bouquet M3U ed Enigma2"
+
+#~ msgid "Edit"
+#~ msgstr "Modifica"
+
+#, python-brace-format
+#~ msgid "Loaded {} mappings"
+#~ msgstr "Mappature {} caricate"
+
+#, python-format
+#~ msgid "Processing: %d/%d (%d%%)"
+#~ msgstr "Elaborazione: %d/%d (%d%%)"
+
+#, python-format
+#~ msgid "Processing: %(current)d/%(total)d (%(percent)d%%)"
+#~ msgstr "Elaborazione: %(corrente)d/%(totale)d (%(percentuale)d%%)"
+
+#~ msgid "Converting to TV"
+#~ msgstr "Converti in TV"
+
+#~ msgid "Converting to M3U"
+#~ msgstr "Converti in M3U"
+
+#~ msgid "Converting JSON to TV"
+#~ msgstr "Converti JSON in TV"
+
+#~ msgid "Converting JSON to M3U"
+#~ msgstr "Converti JSON in M3U"
+
+#~ msgid "Converting XSPF to M3U"
+#~ msgstr "Converti XSPF in M3U"
+
+#~ msgid "Converting M3U to JSON"
+#~ msgstr "Converti in JSON"
+
+#~ msgid "Error saving bouquet"
+#~ msgstr "Errore durante il salvataggio del bouquet"
+
+#~ msgid "🔙 Cancel"
+#~ msgstr "🔙 Annulla"
+
+#~ msgid "❌ Cancel"
+#~ msgstr "❌ Annulla"
+
+#~ msgid "Press RED to open file browser first"
+#~ msgstr "Premere ROSSO per aprire prima il file browser"
+
+#~ msgid "No file specified"
+#~ msgstr "Nessun file specificato"
+
+#, python-brace-format
+#~ msgid "Searching matches for: {}"
+#~ msgstr "Ricerca corrispondenze per: {}"
+
+#~ msgid "Error parsing file. File may be too large or corrupt."
+#~ msgstr ""
+#~ "Errore durante l'analisi del file. Il file potrebbe essere troppo grande "
+#~ "o danneggiato."
+
+#~ msgid "Mapping updated successfully"
+#~ msgstr "Mappatura aggiornata con successo"
+
+#~ msgid "Plugin Directory"
+#~ msgstr "Cartella del Plugin"
+
+#~ msgid "Converting"
+#~ msgstr "Conversione"
+
+#~ msgid "Select a mapping to edit or delete"
+#~ msgstr "Seleziona una mappatura da modificare o eliminare"
+
+#~ msgid "Use LEFT/RIGHT to change focus"
+#~ msgstr "Usa SINISTRA/DESTRA per cambiare"
+
+#~ msgid "Error accessing manual database"
+#~ msgstr "Errore durante l'accesso al database manuale"
+
+#~ msgid "✅ MANUAL BOUQUET CREATED SUCCESSFULLY"
+#~ msgstr "✅ BOUQUET MANUALE CREATO CON SUCCESSO"
+
+#, python-brace-format
+#~ msgid "📁 Bouquet name: {}"
+#~ msgstr "📁 Nome del bouquet: {}"
+
+#, python-brace-format
+#~ msgid "📊 Manual changes applied: {} channels"
+#~ msgstr "📊 Modifiche manuali applicate: {} canali"
+
+#~ msgid "📍 Location: /etc/enigma2/userbouquet.*.tv"
+#~ msgstr "📍 Posizione: /etc/enigma2/userbouquet.*.tv"
+
+#~ msgid "🎯 The original bouquet remains unchanged."
+#~ msgstr "🎯 Il bouquet originale rimane invariato."
+
+#~ msgid "You can compare both versions and keep the preferred one."
+#~ msgstr "Puoi confrontare entrambe le versioni e mantenere quella preferita."
+
+#, python-brace-format
+#~ msgid "✅ Manual bouquet saved with {} changes"
+#~ msgstr "✅ Bouquet manuale salvato con {} modifiche"
+
+#~ msgid "✅ Changes saved successfully"
+#~ msgstr "✅ Modifiche salvate con successo"
+
+#~ msgid "Database is empty - No manual mappings found"
+#~ msgstr "Il database è vuoto - Nessuna mappatura manuale trovata"
+
+#~ msgid "No manual mappings in database"
+#~ msgstr "Nessuna mappatura manuale nel database"
+
+#, python-brace-format
+#~ msgid "Loaded {} manual mappings"
+#~ msgstr "Caricate {} mappature manuali"
+
+#~ msgid "Error loading manual database"
+#~ msgstr "Errore durante il caricamento del database manuale"
+
+#~ msgid "Please select a mapping to edit"
+#~ msgstr "Seleziona una mappatura da modificare"
+
+#~ msgid "✅ Changes saved!"
+#~ msgstr "✅ Modifiche salvate!"
+
+#~ msgid "❌ Error saving"
+#~ msgstr "❌ Errore durante il salvataggio"
+
+#, python-brace-format
+#~ msgid "Mapping deleted: {}"
+#~ msgstr "Mappatura eliminata: {}"
+
+#~ msgid "Assign Match"
+#~ msgstr "Assegna Match"
+
+#~ msgid "Error saving database after deletion"
+#~ msgstr "Errore durante il salvataggio del database dopo l'eliminazione"
+
+#~ msgid "Error: Mapping not found in database"
+#~ msgstr "Errore: mappatura non trovata nel database"
+
+#, python-brace-format
+#~ msgid "• Incompatible Matches: {}"
+#~ msgstr "• Corrispondenze incompatibili: {}"
+
+#~ msgid "⚙️ System Tools - System Utilities"
+#~ msgstr "⚙️ Strumenti di sistema - Utilità di sistema"
+
+#~ msgid "Conversion completed with unknown result"
+#~ msgstr "Conversione completata con risultato sconosciuto"
+
+#, python-brace-format
+#~ msgid "📞 Total requests: {}"
+#~ msgstr "📞 Richieste totali: {}"
+
+#, python-brace-format
+#~ msgid "📊 Channels converted: {}"
+#~ msgstr "📊 Canali convertiti: {}"
+
+#, python-brace-format
+#~ msgid "🎯 JSON structure: {}"
+#~ msgstr "🎯 Struttura JSON: {}"
+
+#~ msgid "Developed for Enigma2"
+#~ msgstr "Sviluppato per Enigma2"
+
+#~ msgid "------- Features -------"
+#~ msgstr "------- Caratteristiche -------"
+
+#~ msgid " • Convert M3U playlists to bouquets"
+#~ msgstr " • Conversione M3U in Bouquet"
+
+#~ msgid " • M3U ➔ Enigma2 Bouquets"
+#~ msgstr " • M3U ➔ Bouquets Enigma2"
+
+#~ msgid " • Enigma2 Bouquets ➔ M3U"
+#~ msgstr " • Bouquet Enigma2 ➔ M3U"
+
+#~ msgid " • JSON ➔ Enigma2 Bouquets"
+#~ msgstr " • JSON ➔ Bouquets Enigma2"
+
+#~ msgid " • XSPF ➔ M3U Playlist"
+#~ msgstr " • XSPF ➔ Playlist M3U"
+
+#~ msgid " • Remove M3U Bouquets"
+#~ msgstr " • Rimuovere Bouquets M3U"
+
+#~ msgid " • Auto mapping IPTV/DVB-S/C/T"
+#~ msgstr " • Mappatura automatica IPTV/DVB-S/C/T"
+
+#~ msgid " • Add EPG refs where available"
+#~ msgstr " • Aggiungere riferimenti EPG dove disponibili"
+
+#~ msgid " • Simple and lightweight"
+#~ msgstr " • Semplice e leggero"
+
+#~ msgid "------- Usage -------"
+#~ msgstr "------- Utilizzo -------"
+
+#~ msgid " • Press Green to convert selection"
+#~ msgstr " • Premere Verde per convertire la selezione"
+
+#~ msgid " • Press OK to play a stream"
+#~ msgstr " • Premere OK per riprodurre"
+
+#~ msgid " • Press Back to return"
+#~ msgstr " • Premere Indietro per tornare indietro"
+
+#~ msgid "Enjoy your enhanced playlists!"
+#~ msgstr "Goditi le tue playlist migliorate!"
+
+#~ msgid "If you like this plugin, consider"
+#~ msgstr "Se ti piace questo plugin, considera"
+
+#~ msgid "buying me a coffee ☕"
+#~ msgstr "offrimi un caffè ☕"
+
+#~ msgid "Scan the QR code to support development"
+#~ msgstr "Scansiona il codice QR per supportare lo sviluppo"
+
+#~ msgid "It helps keep the plugin alive"
+#~ msgstr "Aiuta a mantenere attivo il plugin"
+
+#~ msgid "and updated. Thank you!"
+#~ msgstr "e aggiornato. Grazie!"
+
+#~ msgid "File processing error"
+#~ msgstr "Errore di elaborazione del file"
+
+#~ msgid "Filter"
+#~ msgstr "Filtro"
+
+#~ msgid "No file loaded to filter"
+#~ msgstr "Nessun file caricato da filtrare"
+
+#, python-format
+#~ msgid "Filter: %s"
+#~ msgstr "Filtro: %s"
+
+#, python-format
+#~ msgid "Successfully converted %d channels to TV bouquets"
+#~ msgstr "Convertiti con successo %d canali in bouquet TV"
+
+#, python-format
+#~ msgid "Successfully converted %d channels to M3U playlist"
+#~ msgstr "Conversione riuscita di %d canali in playlist M3U"
+
+#, python-format
+#~ msgid "Successfully converted %d JSON channels to TV bouquets"
+#~ msgstr "Convertiti con successo %d canali JSON in bouquet TV"
+
+#, python-format
+#~ msgid "Successfully converted %d JSON channels to M3U playlist"
+#~ msgstr "Conversione riuscita di %d canali JSON in playlist M3U"
+
+#~ msgid "Successfully converted XSPF to M3U playlist"
+#~ msgstr "Conversione riuscita della playlist XSPF in M3U"
+
+#, python-format
+#~ msgid "Successfully converted %d M3U channels to JSON"
+#~ msgstr "Conversione riuscita di %d canali M3U in JSON"
+
+#, python-format
+#~ msgid ""
+#~ "\n"
+#~ "EPG mapped for %d channels"
+#~ msgstr ""
+#~ "\n"
+#~ "EPG mappato per %d canali"
+
+#~ msgid ""
+#~ "\n"
+#~ "EPG files generated in /etc/epgimport/"
+#~ msgstr ""
+#~ "\n"
+#~ "File EPG generati in /etc/epgimport/"
+
+#, python-format
+#~ msgid ""
+#~ "\n"
+#~ "Saved to: %s"
+#~ msgstr ""
+#~ "\n"
+#~ "Salva in: %s"
+
+#, python-brace-format
+#~ msgid "✅ Compatible in cache: {}"
+#~ msgstr "✅ Compatibile nella cache: {}"
+
+#, python-brace-format
+#~ msgid "❌ Incompatible Matches: {}"
+#~ msgstr "❌ Corrispondenze incompatibili: {}"
+
+#~ msgid "Create Backup"
+#~ msgstr "Crea backup"
+
+#~ msgid "Tools Menu"
+#~ msgstr "Menu Strumenti"
+
+#~ msgid "Ready to convert JSON to TV"
+#~ msgstr "Pronto per la conversione JSON to TV"
+
+#~ msgid "Ready to convert JSON to M3U"
+#~ msgstr "Pronto per la conversione JSON to M3U"
+
+#~ msgid "Ready to convert XSPF to M3U"
+#~ msgstr "Pronto per convertire XSPF in M3U"
+
+#~ msgid "Ready to convert M3U to JSON"
+#~ msgstr "Pronto per la conversione M3U to JSON"
+
+#, python-format
+#~ msgid "Creating single bouquet: %s"
+#~ msgstr "Creazione singolo bouquet: %s"
+
+#, python-format
+#~ msgid "Creating bouquet: %s"
+#~ msgstr "Creazione bouquet: %s"
+
+#, python-format
+#~ msgid "📊 Total channels processed: %d"
+#~ msgstr "📊 Totale Canali processati: %d"
+
+#, python-format
+#~ msgid "📡 EPG mapped channels: %d"
+#~ msgstr "📡 EPG mappato per %d canali"
+
+#, python-format
+#~ msgid "💾 Cache efficiency: %s"
+#~ msgstr "💾 Efficienza della cache: %s"
+
+#, python-format
+#~ msgid "🔍 Cache size: %d"
+#~ msgstr "🔍 Dimensione cache: %d"
+
+#, python-format
+#~ msgid "🔍 Compatible in cache: %d"
+#~ msgstr "🔍 Compatibile nella cache: %d"
+
+#, python-format
+#~ msgid "🔍 Incompatible Matches: %d"
+#~ msgstr "🔍 Corrispondenze incompatibili: %d"
+
+#, python-format
+#~ msgid "📊 Rytec channels: %d"
+#~ msgstr "📊 Totale Canali: %d"
+
+#, python-format
+#~ msgid "📊 Channels converted: %d"
+#~ msgstr "📊 Canali convertiti: %d"
+
+#, python-format
+#~ msgid "💾 Output file: %s"
+#~ msgstr "💾 File di output: %s"
+
+#, python-format
+#~ msgid "📁 File size: %s"
+#~ msgstr "File dimensioni: %s"
+
+#, python-format
+#~ msgid "🎯 JSON structure: %s"
+#~ msgstr "🎯 Struttura JSON: %s"
+
+#, python-format
+#~ msgid "⏱️ Conversion type: %s"
+#~ msgstr "⏱️Tipo di Conversione: %s"
+
+#, python-format
+#~ msgid "Processing: %s"
+#~ msgstr "Elaborazione: %s"
+
+#, python-format
+#~ msgid "Successfully converted %d channels"
+#~ msgstr "Convertiti con successo %d canali"
+
+#~ msgid "No channels loaded!"
+#~ msgstr "Nessun canale caricato!"
+
+#, python-format
+#~ msgid ""
+#~ "Error preparing summary:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Errore durante la preparazione del riepilogo:\n"
+#~ "%s"
+
+#~ msgid "=== Conversion Summary ==="
+#~ msgstr "=== Riepilogo della conversione ==="
+
+#, python-format
+#~ msgid "Valid channels: %d"
+#~ msgstr "Canali validi: %d"
+
+#, python-format
+#~ msgid "Groups detected: %d"
+#~ msgstr "Gruppi rilevati: %d"
+
+#~ msgid "Press OK to confirm or Cancel to abort."
+#~ msgstr "Premere OK per confermare o Annulla per annullare."
+
+#~ msgid "Sample channels:"
+#~ msgstr "Canali campione:"
+
+#, python-format
+#~ msgid "Summary generation error: %s"
+#~ msgstr "Errore di generazione del riepilogo: %s"
+
+#, python-format
+#~ msgid ""
+#~ "Loaded %d channels. Are you ready to convert? Press Green to proceed."
+#~ msgstr ""
+#~ "Caricati %d canali. Pronti per la conversione? Premi Verde per procedere."
+
+#, python-format
+#~ msgid "Loaded %d channels. Ready to convert to TV bouquets."
+#~ msgstr "Caricati %d canali. Pronti per la conversione in bouquet TV."
+
+#, python-format
+#~ msgid "Loaded %d channels. Ready to convert to M3U playlist."
+#~ msgstr "Caricati %d canali. Pronti per la conversione in playlist M3U."
+
+#, python-format
+#~ msgid ""
+#~ "Successfully converted %d channels to JSON\n"
+#~ "Saved to: %s"
+#~ msgstr ""
+#~ "Conversione di %d canali in JSON completata con successo\n"
+#~ "Salvato in: %s"
+
+#~ msgid "Select XSPF playlist to convert"
+#~ msgstr "Seleziona la playlist XSPF da convertire"
+
+#~ msgid "Select file"
+#~ msgstr "Seleziona file"
+
+#~ msgid "Proceed to file selection"
+#~ msgstr "Procedi alla selezione del file"
+
+#~ msgid "Show conversion info"
+#~ msgstr "Mostra informazioni sulla conversione"
+
+#~ msgid "How do you want to proceed?"
+#~ msgstr "How do you want to proceed?"
+
+#~ msgid "Are you sure you want to convert this file?"
+#~ msgstr "Sei sicuro di voler convertire questo file?"
+
+#~ msgid "Convert to Bouquet"
+#~ msgstr "Converti in BOUQUET"
+
+#~ msgid "Convert to XSPF"
+#~ msgstr "Converti in XSPF"
+
+#~ msgid "Invalid JSON file"
+#~ msgstr "File JSON non valido"
+
+#~ msgid "Storage"
+#~ msgstr "Archivio"
+
+#~ msgid "Disk"
+#~ msgstr "Disco"
+
+#~ msgid "Temporary Storage"
+#~ msgstr "Memoria Temporanea"
+
+#~ msgid "M3U file loaded. Press Green to convert to bouquet"
+#~ msgstr "File M3U caricato. Premi Verde per convertire in bouquet"
+
+#~ msgid "Convert JSON to Bouquet"
+#~ msgstr "Converti JSON in Bouquet"
+
+#~ msgid "XSPF playlist loaded. Ready to convert"
+#~ msgstr "Playlist XSPF caricata. Pronta per la conversione"
+
+#, python-format
+#~ msgid ""
+#~ "Error browser file:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Errore ricerca file:\n"
+#~ "%s"
+
+#~ msgid "No files selected"
+#~ msgstr "Nessun file selezionato"
+
+#~ msgid "Selected file does not exist"
+#~ msgstr "Il file selezionato non esiste"
+
+#, python-format
+#~ msgid "Error parsing JSON: %s"
+#~ msgstr "Errore di parsing JSON: %s"
+
+#, python-format
+#~ msgid "Error parsing XSPF: %s"
+#~ msgstr "Errore di parsing XSPF: %s"
+
+#~ msgid "Convert Enigma2 Bouquets to M3U"
+#~ msgstr "Conversione Bouquet E2 in M3U"
+
+#~ msgid "Remove Enigma2 Bouquets Created with M3UConverter"
+#~ msgstr "Rimuove i Bouquet creati con M3UConverter"
+
+#~ msgid "Settings"
+#~ msgstr "Configura"
+
+#~ msgid "Select a valid M3U file"
+#~ msgstr "Seleziona un file M3u valido"
+
+#~ msgid "Select a valid TV bouquet"
+#~ msgstr "Seleziona un bouquet Tv valido"
+
+#, python-format
+#~ msgid "Exporting: %s"
+#~ msgstr "Convertendo: %s"
+
+#~ msgid "TV to M3U conversion ready"
+#~ msgstr "Conversione da TV a M3U pronta"
+
+#~ msgid "M3U to Bouquet conversion ready"
+#~ msgstr "Conversione da M3U a Bouquet pronta"
+
+#~ msgid "JSON to Bouquet conversion ready"
+#~ msgstr "Conversione da JSON a Bouquet pronta"
+
+#~ msgid "Last modified: 2025-07-09"
+#~ msgstr "Utlima modifica:"
+
+#, python-format
+#~ msgid "Selected file: %s. Are you ready to convert? Press Green to proceed."
+#~ msgstr ""
+#~ "File selezionato: %s. Pronto per la conversione? Premi il tasto verde per "
+#~ "procedere."
